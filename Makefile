@@ -12,6 +12,9 @@ local:
 	$(ENGINE)
 
 check:
+	cd lean && sha256sum --quiet -c SHA256SUMS
+	python3 lean/check-grid.py
+	python3 lean/check-adaptive.py
 	python3 checks/local.py > checks/local.actual
 	diff -u checks/local.txt checks/local.actual
 	python3 checks/bounds.py > checks/bounds.actual

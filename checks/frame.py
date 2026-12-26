@@ -16,12 +16,12 @@ def constants():
     assert gamma**2 < 2*(1-Q(1, x*x))
     assert 2 + Q(1,x) <= Jmax <= Q(x*x-1,200*x)
     assert gamma + 8*Jmax < 18
-    limit = gamma**2 - 1/(2400*Jmax) + Q(18,x)
-    delta = Q(39999,40001)
-    assert limit < Q(999948,10**6)**2
-    assert 2*gamma/x < Q(1,10**6)
-    assert Q(999949,10**6) < delta < 1
-    assert (1+delta)/(1-delta) == 200**2
+    limit = gamma**2 - 1/(2000*Jmax) + Q(18,x)
+    delta, equal = Q(99993,100000), Q(999931,10**6)
+    assert limit < delta**2
+    assert delta + 2*gamma/x < equal < 1
+    assert (1+delta)/(1-delta) < 170**2
+    assert (1+equal)/(1-equal) < 171**2
     print("Corollary 8 exact upper bound for squared norm:", limit)
     print("Support, threshold, rounding, Fourier perturbation and condition constants: PASS")
 
@@ -38,11 +38,11 @@ def arithmetic():
             for m in (n-1, n):
                 J = (4*t+m-1)//m
                 assert (m-8)**2 >= p and m <= J <= t//100
-                boundary = isqrt(600*J)
+                boundary = isqrt(500*J)
                 for b in [0, 1, boundary-1, boundary, boundary+1, m//2, m-1, m]:
-                    e = b*b//(600*J)
-                    assert b <= J and e*J <= b*b//600
-                    bound = Q((m-8)*b*b, 1200*J)-Q(m,2)-4*J
+                    e = b*b//(500*J)
+                    assert b <= J and e*J <= b*b//500
+                    bound = Q((m-8)*b*b, 1000*J)-Q(m,2)-4*J
                     actual = e*(m-Q(2*t,J)-4)-4*J if e else 0
                     assert actual >= bound
                     count += 1

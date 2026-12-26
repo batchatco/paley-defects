@@ -11,20 +11,20 @@ if not __debug__:
 
 
 def explicit():
-    # In Lemma 5(i), e/J <= e/n <= 1/600 and 196 eJ/n <= N <= 197 eJ/n.
-    x = F(1, 600)
-    assert (3*197+4)*x < 1
-    assert (1-4*x)*(196-4) > 190 > 189 > 4*(47+4*x)
-    assert (47+4*x)/100 < 1
-    left = (47*(1-4*x)-8*(2+4*x)**2)/(2+201*x)
-    right = 2*(3+F(4,196))**2*197*x
-    assert left > F(619,100) > 6 > right
+    # N >= 165 eJ/n - 1 and b = 4e-2 give N-b >= 161 eJ/n.
+    x, cap = F(1,500), F(159,4)
+    assert (3*165+4)*x < 1
+    assert (1-4*x)*161 > F(1597,10) > F(1591,10) > 4*(cap+4*x)
+    assert (cap+4*x)/100 < 1
+    left = (cap*(1-4*x)-8*(2+4*x)**2)/(2+169*x)
+    right = (3+F(4,164))**2*165*x
+    assert left > F(306,100) > F(302,100) > right
     print("Lemma 5(i), normalized left lower and right upper bounds:", left, right)
     # Theorem 1, and the limiting constant of Corollary 3.
     assert 1-F(1,2)-F(4,500)-F(120000,2000000) > F(2,5)
     assert F(2,5)/2/6000 == F(1,30000)
-    assert F(1,600*4)*F(1,2)*F(1,2) == F(1,9600)
-    assert F(2,9600) == F(1,4800)
+    assert F(1,500*4)*F(1,2)*F(1,2) == F(1,8000) > F(1,9000)
+    assert F(2,9000) == F(1,4500)
     assert F(20)**5 > 2000000
     print("Theorem 1 and Corollary 3 numerical constants: PASS")
 

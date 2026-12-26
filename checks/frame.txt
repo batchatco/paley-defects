@@ -1,4 +1,4 @@
-Corollary 8 exact upper bound for squared norm: 2400944448163/2401200000000
+Corollary 8 exact upper bound for squared norm: 800281482721/800400000000
 Support, threshold, rounding, Fourier perturbation and condition constants: PASS
 Integer parameter cases (including nonprime test sizes): 128
 Conference identity and Fourier normalizations: PASS

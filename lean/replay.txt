@@ -1,0 +1,890 @@
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+compiled PaleyJets
+compiled PaleyMultiplicity
+compiled PaleyIndex
+compiled PaleyCutoffs
+compiled PaleyDefects
+compiled PaleyDescent
+compiled PaleyCRT
+compiled PaleyRemainder
+compiled PaleyRank
+compiled PaleyWide
+compiled PaleyGrid
+compiled PaleySlices
+compiled PaleyReduction
+compiled PaleyLocal
+compiled PaleyRecurrence
+compiled PaleyShort
+compiled PaleyCoordinates
+compiled PaleyLift
+compiled PaleyCompression
+compiled PaleyRows
+compiled PaleyBasis
+compiled PaleyEvaluation
+compiled PaleyEncoding
+compiled PaleyPole
+compiled PaleyDifferentiate
+compiled PaleyLayers
+compiled PaleySeed
+compiled PaleyStart
+compiled PaleyImages
+compiled PaleyTheoremOne
+compiled PaleyQuadratic
+compiled PaperCheck
+compiled PaleyColumns
+compiled PaleyFrameBounds
+compiled PaleySpectral
+compiled PaleyFrame
+compiled PaleyConference
+compiled PaleyRealization
+compiled FrameCheck
+compiled PaleyFiltered
+compiled PaleyRemainderCost
+compiled PaleyEarly
+compiled PaleySliceCost
+compiled PaleyFold
+compiled PaleySmallerGrid
+compiled PaleyGridCost
+compiled PaleyLine
+compiled PaleyProfile
+compiled PaleyBlock
+compiled PaleyFiltration
+compiled PaleyRect
+compiled PaleyGenerators
+compiled PaleyNormalize
+compiled PaleyGrowingMatrix
+compiled PaleyThirteen
+compiled PaleyTrim
+compiled PaleyReindex
+compiled PaleyRecursion
+compiled PaleyGridBase
+compiled PaleyDimension
+compiled PaleyBoxSlice
+compiled PaleyBoxMean
+compiled PaleyBox
+compiled PaleyRaise
+compiled PaleyRaiseGrid
+compiled PaleyRaiseLayer
+compiled PaleyRaiseMove
+compiled PaleyRaiseLead
+compiled PaleyRaiseRestrict
+compiled PaleyRaiseRank
+compiled PaleyRaiseSynthesis
+compiled PaleyRaisePivots
+compiled PaleyFourteen
+compiled PaleyAgreement
+compiled PaleyAgreementRank
+compiled PaleyAgreementLift
+compiled PaleyManyWeights
+compiled PaleyFifteen
+compiled PaleySeriesODE
+compiled PaleyManyLocal
+compiled PaleyManyRecurrence
+compiled PaleyManyShort
+compiled PaleyManyCoordinates
+compiled PaleyManyLift
+compiled PaleyManyConvert
+compiled PaleyManyGlobal
+compiled PaleyManyConstruction
+compiled PaleyFiniteBudget
+compiled PaleyFinitePlan
+compiled PaleyFiniteGap
+compiled PaleyFixedWindow
+compiled PaleyFixedCharge
+compiled PaleyFixedPlan
+compiled PaleyFixedSchedule
+compiled PaleyFixedClique
+compiled PaleyCliquePower
+compiled PaleyCliqueThreshold
+compiled PaleyCliqueLog
+compiled PaleyAdaptiveRoot
+compiled PaleyAdaptiveStep
+compiled PaleyAdaptivePlan
+compiled PaleyAdaptiveRoom
+compiled PaleyAdaptiveSchedule
+compiled PaleyAdaptiveAverage
+compiled PaleyAdaptiveGap
+compiled PaleyAdaptiveConstants
+compiled PaleyAdaptivePrime
+compiled PaleyAdaptiveLog
+compiled PaleyAdaptiveResult
+compiled PaleyUnequalChoice
+compiled PaleyUnequalSchedule
+compiled PaleyUnequalLog
+compiled PaleyUnequalResult
+compiled PaleyPhaseDistance
+compiled PaleyPhaseKernel
+compiled PaleyPhaseRow
+compiled PaleyPhaseSize
+compiled PaleyPhaseResult
+compiled PaleyAdaptiveAsymptotic
+compiled PaleySharpRound
+compiled PaleySharpWindow
+compiled PaleySharpCost
+compiled PaleySharpCharge
+compiled PaleySharpMean
+compiled PaleySharpGain
+compiled PaleySharpProfile
+compiled PaleySharpBox
+compiled PaleySharpCutoff
+compiled PaleySharpReady
+compiled PaleySharpPlan
+compiled PaleySharpEventual
+compiled PaleySharpStart
+compiled PaleySharpDefect
+compiled PaleySharpRates
+compiled PaleySharpCapacity
+compiled PaleySharpUniform
+compiled PaleySharpRatio
+compiled PaleySharpTrim
+compiled PaleySharpSizes
+compiled PaleySharpApply
+compiled PaleySharpCharacter
+compiled PaleySharpClique
+compiled SixCheck
+compiled PaleyDense
+compiled PaleyPower
+compiled TwoCheck
+compiled PaleyBalanced
+compiled PaleyArc
+compiled ThreeCheck
+compiled FiveCheck
+compiled PaleyRandom
+compiled PaleyRandomBox
+compiled PaleyExtreme
+compiled PaleyTest
+compiled SevenCheck
+compiled PaleyFourierSum
+compiled PaleyFoldFourier
+compiled PaleySignature
+compiled PaleyCosine
+compiled PaleyGauss
+compiled PaleyFourier
+compiled PaleyFourierGram
+compiled FourierCheck
+replaying PaleyJets
+replaying PaleyMultiplicity
+replaying PaleyIndex
+replaying PaleyCutoffs
+replaying PaleyDefects
+replaying PaleyDescent
+replaying PaleyCRT
+replaying PaleyRemainder
+replaying PaleyRank
+replaying PaleyWide
+replaying PaleyGrid
+replaying PaleySlices
+replaying PaleyReduction
+replaying PaleyLocal
+replaying PaleyRecurrence
+replaying PaleyShort
+replaying PaleyCoordinates
+replaying PaleyLift
+replaying PaleyCompression
+replaying PaleyRows
+replaying PaleyBasis
+replaying PaleyEvaluation
+replaying PaleyEncoding
+replaying PaleyPole
+replaying PaleyDifferentiate
+replaying PaleyLayers
+replaying PaleySeed
+replaying PaleyStart
+replaying PaleyImages
+replaying PaleyTheoremOne
+replaying PaleyQuadratic
+replaying PaperCheck
+replaying PaleyColumns
+replaying PaleyFrameBounds
+replaying PaleySpectral
+replaying PaleyFrame
+replaying PaleyConference
+replaying PaleyRealization
+replaying FrameCheck
+replaying PaleyFiltered
+replaying PaleyRemainderCost
+replaying PaleyEarly
+replaying PaleySliceCost
+replaying PaleyFold
+replaying PaleySmallerGrid
+replaying PaleyGridCost
+replaying PaleyLine
+replaying PaleyProfile
+replaying PaleyBlock
+replaying PaleyFiltration
+replaying PaleyRect
+replaying PaleyGenerators
+replaying PaleyNormalize
+replaying PaleyGrowingMatrix
+replaying PaleyThirteen
+replaying PaleyTrim
+replaying PaleyReindex
+replaying PaleyRecursion
+replaying PaleyGridBase
+replaying PaleyDimension
+replaying PaleyBoxSlice
+replaying PaleyBoxMean
+replaying PaleyBox
+replaying PaleyRaise
+replaying PaleyRaiseGrid
+replaying PaleyRaiseLayer
+replaying PaleyRaiseMove
+replaying PaleyRaiseLead
+replaying PaleyRaiseRestrict
+replaying PaleyRaiseRank
+replaying PaleyRaiseSynthesis
+replaying PaleyRaisePivots
+replaying PaleyFourteen
+replaying PaleyAgreement
+replaying PaleyAgreementRank
+replaying PaleyAgreementLift
+replaying PaleyManyWeights
+replaying PaleyFifteen
+replaying PaleySeriesODE
+replaying PaleyManyLocal
+replaying PaleyManyRecurrence
+replaying PaleyManyShort
+replaying PaleyManyCoordinates
+replaying PaleyManyLift
+replaying PaleyManyConvert
+replaying PaleyManyGlobal
+replaying PaleyManyConstruction
+replaying PaleyFiniteBudget
+replaying PaleyFinitePlan
+replaying PaleyFiniteGap
+replaying PaleyFixedWindow
+replaying PaleyFixedCharge
+replaying PaleyFixedPlan
+replaying PaleyFixedSchedule
+replaying PaleyFixedClique
+replaying PaleyCliquePower
+replaying PaleyCliqueThreshold
+replaying PaleyCliqueLog
+replaying PaleyAdaptiveRoot
+replaying PaleyAdaptiveStep
+replaying PaleyAdaptivePlan
+replaying PaleyAdaptiveRoom
+replaying PaleyAdaptiveSchedule
+replaying PaleyAdaptiveAverage
+replaying PaleyAdaptiveGap
+replaying PaleyAdaptiveConstants
+replaying PaleyAdaptivePrime
+replaying PaleyAdaptiveLog
+replaying PaleyAdaptiveResult
+replaying PaleyUnequalChoice
+replaying PaleyUnequalSchedule
+replaying PaleyUnequalLog
+replaying PaleyUnequalResult
+replaying PaleyPhaseDistance
+replaying PaleyPhaseKernel
+replaying PaleyPhaseRow
+replaying PaleyPhaseSize
+replaying PaleyPhaseResult
+replaying PaleyAdaptiveAsymptotic
+replaying PaleySharpRound
+replaying PaleySharpWindow
+replaying PaleySharpCost
+replaying PaleySharpCharge
+replaying PaleySharpMean
+replaying PaleySharpGain
+replaying PaleySharpProfile
+replaying PaleySharpBox
+replaying PaleySharpCutoff
+replaying PaleySharpReady
+replaying PaleySharpPlan
+replaying PaleySharpEventual
+replaying PaleySharpStart
+replaying PaleySharpDefect
+replaying PaleySharpRates
+replaying PaleySharpCapacity
+replaying PaleySharpUniform
+replaying PaleySharpRatio
+replaying PaleySharpTrim
+replaying PaleySharpSizes
+replaying PaleySharpApply
+replaying PaleySharpCharacter
+replaying PaleySharpClique
+replaying SixCheck
+replaying PaleyDense
+replaying PaleyPower
+replaying TwoCheck
+replaying PaleyBalanced
+replaying PaleyArc
+replaying ThreeCheck
+replaying FiveCheck
+replaying PaleyRandom
+replaying PaleyRandomBox
+replaying PaleyExtreme
+replaying PaleyTest
+replaying SevenCheck
+replaying PaleyFourierSum
+replaying PaleyFoldFourier
+replaying PaleySignature
+replaying PaleyCosine
+replaying PaleyGauss
+replaying PaleyFourier
+replaying PaleyFourierGram
+replaying FourierCheck
+'Paley.Jets.wronskian_small_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.bivariate_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.propagate_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Window.cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Layer.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.exclude_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.explicit_of_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quantitative_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.balanced_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.jetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.remainder_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.relation_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Wide.cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.grid_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.normalized_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.data_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.slice_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.slice_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.separation_of_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.explicit_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quantitative_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.local_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Reduced.agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.theorem_one_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Rec.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Short.in_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Short.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.coordinates_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.explicit_of_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quantitative_of_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Rows.scalar_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.select_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.family_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.pole_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.rect_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.step_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.seed_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.start_of_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.family_of_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.pole_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.explicit_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.squares_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.squares_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.same_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quadratic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quadratic_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quadratic_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.quadratic_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.diff_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.equation18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.equation18_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.entry_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.part_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.mass_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.column_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.frame_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.frame_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.mass_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.schur_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.schur_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.singular_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.singular_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.gram_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.gram_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.frame_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.corollary_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.conference_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.conference_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.gram_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.eigen_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.gram_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.frame_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.paley_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.frame_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.weight_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.coordinate_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.weighted_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.reduce_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.reduce_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.reduce_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.low_of_tops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.remainder_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.degree_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.plane_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.onPlane_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.plane_dvd_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.factors_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.invisible_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.invisible_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.slice_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.early_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.box_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.base_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.base_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.base_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.node_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.foldAt_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.rem_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.rem_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.denom_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.denom_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.grid_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.smaller_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.in_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.normalized_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.grid_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.onPlane_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.line_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.line_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.index_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.index_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.layer_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.layer_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.multi_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.Profile.line_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.rest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.Profile.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.block_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.block_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.filtered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.System.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.row_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.rect_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.rect_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.many_interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.grid_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.coords_inj' depends on axioms: [Quot.sound]
+'Paley.Growing.coords_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.atom_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.atom_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.shape_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.shape_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mix_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mix_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mix_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.form_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.form_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.basis_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mix_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.normalized_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.thirteen_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.join_inj' depends on axioms: [propext, Quot.sound]
+'Paley.Growing.join_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.join_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.trim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.trim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.small_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.trim_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.dim_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.lift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.trim_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.join_denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.assemblage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.mu_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.equation13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.matrix_nullity_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.base_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.box_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.box_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.plane_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.multiply_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.decode_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.decode_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.decode_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.dimension_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Growing.aDim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.slice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.mem_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.fiber_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.sum_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.lattice_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.lattice_box_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Box.enlargement_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.wt_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.wt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.short.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.wt_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.up_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.extra_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.denom_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.derivative_denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.derivative_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.layer_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.space_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.space_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.diff_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coeff_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.layer_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.op_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adjusted_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adjusted_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.move_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.solution.op_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.solution.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lead.move_by' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lex_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.up_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.other_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lead.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pivot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.raised_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.expand_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.test_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tensor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tensor_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.restrict_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.restrict_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lead_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pivots_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.gen_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.synth_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.synth_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.synth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.synth_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.test_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.synth_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pivot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.nullity_le_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pivot_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.enlargement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.equation14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.term_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.images_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.images_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agree.raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.extra_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agree.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.test_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lead_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agreement_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agree.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.offset_inj' depends on axioms: [propext, Quot.sound]
+'Paley.Raise.agree.offset_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lead_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agreement_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.diagonal_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.reverse_wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.reverse_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.reverse_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.reverse_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.initial_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.grid_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.initial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.initial_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.power_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.initial_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.equation15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.trunc_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.theta_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.one_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.relation_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.product_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.relation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.productW_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.map_productW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.grid_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.rest_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.bump_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.psi_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.step_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.bump_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.bump_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.short_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tensor_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coord_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coord_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coord_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.change_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.box_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.convert_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.weight_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.short_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.box_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.nodes_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.many_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tests_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.agreement_of_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.slice_of_no_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sum_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Plan.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Plan.via_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.schedule_of_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Schedule.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Schedule.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Schedule.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_cutoff' depends on axioms: [propext, Quot.sound]
+'Paley.Raise.charge_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.factor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.power_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cost_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.ceiling_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scale_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scale_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scale_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.absorb_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.log_two_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.log_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_sqrt_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_epsilon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.boost_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.root_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.loss_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.gain_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adaptive_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.room_start' depends on axioms: [propext, Quot.sound]
+'Paley.Raise.room_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.select_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.next_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.next_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adaptive_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adaptive_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adaptive_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.adaptive_length' depends on axioms: [propext]
+'Paley.Raise.loss_lower' depends on axioms: [propext, Quot.sound]
+'Paley.Raise.layers_pos' depends on axioms: [propext]
+'Paley.Raise.reserve_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.overhead_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.layers_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.room_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.plan_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.extend_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.extend_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.overhead_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.layers_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.reserve_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.overhead_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.penalty_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.root_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.select_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.cube_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.log_two_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.choose_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.size_of_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.quadratic_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.small_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_cube_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.quadratic_cube_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.width_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pole_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.uneq_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.uneq_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.uneq_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.unequal_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.expense_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.unequal_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.ratio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.unequal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.unequal_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.root_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pair_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.character_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.root_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.absorb_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.character_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.clique_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.unequal_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.SharpRoom.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.SharpRoom.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Rounding.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Rounding.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.loss_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.block_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.charge_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.exp_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.mean_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.exp_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.mean_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_mean_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Rates.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.level_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.level_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scaleK_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.round_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.box_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.contract_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.contract_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Ready.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.exp_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.Rates.tau_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.level_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.ready_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.start_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.choose_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.choose_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.expense_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.potential_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.uniform_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.uniform_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.above_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.theorem_six_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.trim_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.trim_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.size_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.scale_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.theorem_six_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coefficient_seventy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.coefficient_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_070' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCheck.printed_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.family_of_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.initial_from_array' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.dense_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.extend_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.dense_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.small_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.printed_three_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.size_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.printed_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.balanced_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.printed_two_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.phase_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.two_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.sharp_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.kernel_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.printed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Norm.separate_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.fixed_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.separate_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Raise.separate_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.sign_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.prob_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.one_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.pick_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.extend_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.random_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.row_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.Good.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.Good.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.Good.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.Good.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.ag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.slots_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.box_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.test_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.Good.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Barrier.printed_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.leg_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.leg_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.wave_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.wave_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.quadratic_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.point_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.point_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.fold_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.even_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.even_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.sign_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.involution_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.cheb_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.std_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.even_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.even_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.nodes_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.sign_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.vandermonde_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.wave_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.gauss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.residues_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.finite_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.fourier_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.finite_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.entry_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.fourier_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.weighted_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paley.Frame.equal_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

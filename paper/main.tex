@@ -11,7 +11,7 @@ pdfauthor={Bradley Arthur Taylor}]{hyperref}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\sffamily\color{muted}Bilinear character sums over prime fields}
 \fancyhead[R]{\small\sffamily\color{muted}Bradley Arthur Taylor}
-\fancyfoot[L]{\footnotesize\sffamily\color{muted}Preprint \quad $\cdot$ \quad Revision 4 \quad $\cdot$ \quad 26 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Preprint \quad $\cdot$ \quad Revision 5 \quad $\cdot$ \quad 26 December 2026}
 \fancyfoot[R]{\sffamily\color{accent}\thepage}
 \renewcommand{\headrulewidth}{.3pt}
 \usepackage{titlesec}
@@ -48,16 +48,16 @@ Quantitative gaps in bilinear character sums\\over prime fields\par}
 \begin{small}
 \noindent\textbf{\color{accent}Abstract.}
 Let $\chi$ be the quadratic character of $\F$ and let $A,B\subseteq\F$ have sizes $m,n$.
-If $m,n\to\infty$ and $mn\ge cp$ for fixed $c>0$, we prove
+For fixed $c>0$, if $mn\ge cp$ and $m,n$ are sufficiently large, then
 \[
  \sum_{a\in A}\left|\sum_{b\in B}\chi(a+b)\right|
- \le \left(1-\frac{\min(2c,1)}{4800}+o(1)\right)mn .
+ \le \left(1-\frac{\min(2c,1)}{4500}\right)mn .
 \]
 More generally, let $\chi$ have any fixed order $k\ge2$. For $m,n\ge p^\gamma$ with $1/3<\gamma<1/2$ the relative gap is at least $\exp(-O_\gamma((\log p)^{1/3}))$. In particular, for $m,n\ge p^{0.49}$ and sufficiently large $p$,
 \[
  1-\frac{1}{mn}\sum_{a\in A}\left|\sum_{b\in B}\chi(a+b)\right|\ge \exp\!\left(-0.70(\log p)^{1/3}\right).
 \]
-We also obtain $\omega(G_p)<p^{1/3}\exp(0.595(\log p)^{1/3})$ for large prime Paley graphs. For the Paley equiangular tight frame, every submatrix of at most $\lfloor(1+1/20000)\sqrt p\rfloor$ columns has condition number below $200$ for primes $p\equiv1\pmod4$ with $p\ge10^{14}$.
+We also obtain $\omega(G_p)<p^{1/3}\exp(0.595(\log p)^{1/3})$ for large prime Paley graphs. For the Paley equiangular tight frame, every submatrix of at most $\lfloor(1+1/20000)\sqrt p\rfloor$ columns has condition number below $170$ for primes $p\equiv1\pmod4$ with $p\ge10^{14}$. A Lean companion covers all eight numbered results.
 \par\end{small}
 \vspace{3pt}\noindent{\color{muted}\rule{\linewidth}{.3pt}}
 \section{Results}
@@ -68,7 +68,7 @@ Let $p$ be an odd prime. Take nonempty $A,B\subseteq\F$ of sizes $m,n$. Fix a pr
 A zero is never counted. For squares, $D$ counts entries with the wrong nonzero sign. Taking $B$ to be the negative of a vertex set gives the difference convention for Paley graphs.
 
 \begin{thm}\label{explicit}
-If $e,J$ are positive integers with $n\le J\le t/100$ and $eJ\le n^2/600$, then
+If $e,J$ are positive integers with $n\le J\le t/100$ and $eJ\le n^2/500$, then
 \[
  D\ \ge\ \frac e2\left(m-\frac{2t}J-4-\frac{4J}e\right). \tag{1}
 \]
@@ -94,12 +94,12 @@ Let $\chi$ be a nontrivial multiplicative character of fixed order $k$, extended
 \]
 The second moment gives $\sum_a|\sum_b\chi(a+b)|\le\sqrt{mn(p-n)}$ by Cauchy--Schwarz and completion to all rows. Distinct translates have inner product $-1$ since $(a+b)/(a+b')$ runs through $\F\setminus\{1\}$ for $a\ne-b'$, $b\ne b'$. This estimate gives no fixed gap when $mn\le p$ and $n=o(p)$.
 \begin{cor}\label{gap}
-For $m,n\to\infty$ and $mn\ge cp$ with fixed $c>0$,
+For fixed $c>0$, if $mn\ge cp$ and $m,n$ are sufficiently large in terms of $c,k$, then
 \[
  \frac{\gap_\chi(A,B)}{mn}
- \ge \frac{\sin^2(\pi/k)}{9600}\min(kc,1)-o(1).
+ \ge \frac{\sin^2(\pi/k)}{9000}\min(kc,1).
 \]
-For $k=2$ the factor $1/9600$ can be replaced by $1/4800$. For every fixed $\rho,\eps>0$ and $m,n\ge p^{1/3+\rho}$,
+For $k=2$ the factor $1/9000$ can be replaced by $1/4500$. For every fixed $\rho,\eps>0$ and $m,n\ge p^{1/3+\rho}$,
 \[
  \gap_\chi(A,B)\gg_{k,\rho,\eps} mn p^{-\eps}. \tag{3}
 \]
@@ -120,9 +120,9 @@ Take $s=\min(1,\sqrt{t/(mn)})$ and $m'=\lfloor sm\rfloor$, $n'=\lfloor sn\rfloor
 \]
 Thus both sizes diverge and $m'n'=(1+o(1))\min(mn,t)$. Apply (1) with
 \[
- J=\lceil4t/m'\rceil,\qquad e=\lfloor(n')^2/(600J)\rfloor.
+ J=\lceil4t/m'\rceil,\qquad e=\lfloor(n')^2/(500J)\rfloor.
 \]
-Here $n'\le J\le t/100$ eventually, $J\asymp_{c,k} n'$, $e\sim m'(n')^2/(2400t)$ and $J/e=O_{c,k}(1)$. The bracket is at least $m'/2-O_{c,k}(1)$, giving the fraction $m'n'/(9600t)-o(1)$.
+Here $n'\le J\le t/100$ eventually, $J\asymp_{c,k} n'$, $e\sim m'(n')^2/(2000t)$ and $J/e=O_{c,k}(1)$. The bracket is at least $m'/2-O_{c,k}(1)$, giving the fraction $m'n'/(8000t)-o(1)$. Since $\min(mn/t,1)\ge\min(kc,1)>0$, this exceeds $\min(kc,1)/9000$ eventually.
 
 For (3) take $0<\rho<1/6$, the remaining range following from the first assertion. Trim to $M=\min(m,n,\lfloor\sqrt t\rfloor)$ on both sides. Choose $d$ with
 \[
@@ -181,7 +181,7 @@ Part (i) follows from \cite[Lemma 4.1]{C} after changing signs of the grid label
 \begin{lem}\label{grid}
 The grid separates in either of the following regimes.
 \begin{itemize}
-\item[(i)] $d=2$, $n\le J\le t/100$ and $eJ\le n^2/600$.
+\item[(i)] $d=2$, $n\le J\le t/100$ and $eJ\le n^2/500$.
 \item[(ii)] $d\ge2$ is fixed, $n\to\infty$, $e=o(n)$, $e=o(J)$, $J=o(t)$ and $Je^{d-1}=o(n^d)$. Here the assertion holds eventually along every such sequence.
 \end{itemize}
 \end{lem}
@@ -227,7 +227,7 @@ Here is a common estimate for the normalized spaces. Keep $s$ fixed during desce
 Then, writing $\nu=\nu_k(b,R)$,
 \[
  \frac{(P+1)\nu-kR a_k}{\lceil R/N\rceil}
- \ \le\ 2(k-1)M a_{k-1}(b,M)+nM\nu_{k-1}(b,M). \tag{9}
+ \ \le\ (k-1)M a_{k-1}(b,M)+nM\nu_{k-1}(b,M). \tag{9}
 \]
 
 
@@ -245,7 +245,7 @@ Only nonnegative powers of $z$ occur and the coefficient of $\mathbf y^\beta$ is
 \]
 Here $f_j$ can be set to zero above the degree of $V$. Each $T$-coefficient of ${\mathcal R}$ therefore belongs to the normalized space in $k-1$ variables with cutoff $M$.
 
-Require $\deg_T {\mathcal R}<nM-2(k-1)M$, at the first cost on the right of (9). Then ${\mathcal R}$ vanishes on the smaller grid. After evaluation clear by $\prod_{i=2}^k(T+v_i)^{2M}$, giving degree $<nM$. At $T=-u$, if some $v_i=u$, the clearing alone supplies multiplicity $M$. Otherwise all denominators are units, so use $z\equiv T+u\bmod (T+u)^M$ and the original grid relation of $V$. This proves the vanishing. A choice of $\nu_{k-1}(b,M)$ monomial coordinates is injective on the kernel over $K$, by a nonzero minor. Each such coordinate has degree $<nM$ in $T$. Forcing ${\mathcal R}=0$ thus costs at most the second term of (9).
+Require $\deg_T {\mathcal R}<nM-(k-1)M$, at the first cost on the right of (9). Then ${\mathcal R}$ vanishes on the smaller grid. Clear the evaluation by $\prod_{i=2}^k(T+v_i)^M$, giving degree $<nM$. If some $v_i=u$, the clearing supplies at least $M-h$ factors $T+u$ in a term of degree $h$. Its coefficient retains $h$ factors after reduction since both the dividend coefficient and the modulus are divisible by $(T+u)^h$. Otherwise all denominators are units, so use $z\equiv T+u\bmod (T+u)^M$ and the original grid relation of $V$. This proves the vanishing. A choice of $\nu_{k-1}(b,M)$ monomial coordinates is injective on the kernel over $K$, by a nonzero minor. Each such coordinate has degree $<nM$ in $T$. Forcing ${\mathcal R}=0$ thus costs at most the second term of (9).
 
 If (9) fails, choose a nonzero $V$ with ${\mathcal R}=0$. Its degree $q$ is at least $n$ by grid interpolation. Set $U=T+u$. For every $u\in B$ we have
 \[
@@ -266,19 +266,19 @@ The divisibility propagates to all $j$. Modulo $U^N$ keep only $a<N$ and divide 
 We prove $\nu_k(b,R)=o(Rb^{k-1})$ for fixed $k$ when $b=o(n)$, $R=o(t)$, $Rb^{k-1}=o(n^k)$, with $b\ge1$ and $s$ as above. For $R\le n$ this follows by interpolation, which also settles $k=1$. If $\nu_k\ge\delta Rb^{k-1}$ along a subsequence, take $P=\lceil C R\rceil$ with $C>\max(1,2kC_k/\delta)$, $N=\lceil100kbP/n\rceil$, $M=4N$. We have $M=o(R)$ and $Mb^{k-2}\ll Rb^{k-1}/n=o(n^{k-1})$. The hypotheses of (9) hold eventually since $N\ge100kb$, $P\ge n$ and $P+b=o(t)$. Its left side is $\gg PNb^{k-1}$. By induction the right side is $O_k(M^2b^{k-2})+o(nM^2b^{k-2})=o(PNb^{k-1})$, a contradiction. For $k=d$, this contradicts the $Je^{d-1}-(2e)^d$ relations in Section 4, proving Lemma \ref{grid}(ii).
 
 \hd{Two variables}
-Here $n\ge600$, $e\le n/600$, $b=4e-2$, $R=2J+4e$. Set
+Here $n\ge500$, $e\le n/500$, $b=4e-2$, $R=2J+4e$. Set
 \[
- P=47J,\qquad N=\lfloor197eJ/n\rfloor,\qquad M=3N+b.
+ P=\lfloor159J/4\rfloor,\qquad N=\lfloor165eJ/n\rfloor,\qquad M=3N+b.
 \]
-Then $196eJ/n\le N\le197eJ/n$, $M\le595n/600<n\le J$ and $P+b<p$. Also $(n-b)(N-b)\ge(1-4/600)192eJ>190eJ$ while $(b+1)(P+b)<189eJ$. Thus (9) applies. Its right side is at most $2M^2$ by univariate interpolation. The relations give $\nu_2\ge Je-4e^2$. As $a_2\le4eR$ the left side is at least
+Then $164eJ/n\le N\le165eJ/n$, $M\le499n/500<n\le J$ and $P+b<p$. Since $N-b\ge161eJ/n$, we have $(n-b)(N-b)\ge(1-4/500)161eJ>159.7eJ$ while $(b+1)(P+b)<159.1eJ$. Thus (9) applies. Its right side is at most $M^2$ by univariate interpolation. The relations give $\nu_2\ge Je-4e^2$. Using $a_2\le4eR$ and $\lceil R/N\rceil N\le R+N$, the left side is at least
 \[
- \frac{47(1-4/600)-8(2+4/600)^2}{2+201/600}\,JeN>6.19\,JeN .
+ \frac{(159/4)(1-4/500)-8(2+4/500)^2}{2+169/500}\,JeN>3.06\,JeN .
 \]
-But $2M^2\le 2(3+4/196)^2(197/600)JeN<6JeN$. This proves Lemma~\ref{grid}.
+But $M^2\le (3+4/164)^2(165/500)JeN<3.02JeN$. This proves Lemma~\ref{grid}.
 
 \section{Choice of parameters}
 \begin{proof}[Proof of Theorem \ref{explicit}]
-Lemma \ref{grid}(i) and (5) give (1). Take $J=\lceil4t/m\rceil$ and $e=\lfloor n^2/(600J)\rfloor$. Then $n\le J\le5t/m\le t/100$ and $e\ge mn^2/(6000t)$, using $mn^2\ge6000t$. Thus $2t/J\le m/2$ and $4J/e\le120000t^2/(m^2n^2)\le0.06m$. The bracket in (1) exceeds $0.4m$, as claimed. For the indicated balanced range $n^5\ge20^5t^2$ and $t\ge n^2$ imply $n\ge20^5$ and $n^3/t\ge20^{5/2}\sqrt n$.
+Lemma \ref{grid}(i) and (5) give (1). Take $J=\lceil4t/m\rceil$ and $e=\lfloor n^2/(500J)\rfloor$. Then $n\le J\le5t/m\le t/100$ and $e\ge mn^2/(6000t)$, using $mn^2\ge6000t$. Thus $2t/J\le m/2$ and $4J/e\le120000t^2/(m^2n^2)\le0.06m$. The bracket in (1) exceeds $0.4m$, as claimed. For the indicated balanced range $n^5\ge20^5t^2$ and $t\ge n^2$ imply $n\ge20^5$ and $n^3/t\ge20^{5/2}\sqrt n$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem \ref{asym}]
@@ -580,8 +580,8 @@ The entrywise bound alone gives $\|G[\Omega,\Omega]-I\|_{\rm op}\le (|\Omega|-1)
 \begin{cor}\label{frame}
 Put $\gamma=1+1/20000$. For every such prime $p\ge10^{14}$, every nonempty set $\Omega$ of at most $\lfloor\gamma\sqrt p\rfloor$ columns satisfies
 \[
- \|\Phi_{\Omega}^*\Phi_{\Omega}-I\|_{\rm op}<\frac{39999}{40001},
- \qquad \frac{\sigma_{\max}(\Phi_{\Omega})}{\sigma_{\min}(\Phi_{\Omega})}<200. \tag{17}
+ \|\Phi_{\Omega}^*\Phi_{\Omega}-I\|_{\rm op}\le 0.99993,
+ \qquad \frac{\sigma_{\max}(\Phi_{\Omega})}{\sigma_{\min}(\Phi_{\Omega})}<170. \tag{17}
 \]
 Here $\Phi_{\Omega}$ consists of the indicated columns. In particular the first inequality gives a uniform restricted isometry constant strictly below one.
 \end{cor}
@@ -591,30 +591,30 @@ Put $x=\sqrt p\ge10^7$. By interlacing we may take $|\Omega|=n=\lfloor\gamma x\r
  t=(p-1)/2,\qquad J=\lceil4t/m\rceil,\qquad
  m\le J\le 2x+1\le 2.001x\le t/100,
 \]
-where $m\le J$ follows from $m^2\le \gamma^2 p<2(p-1)$. For $U\subseteq A$ of size $b$ put $e=\lfloor b^2/(600J)\rfloor$. We claim
+where $m\le J$ follows from $m^2\le \gamma^2 p<2(p-1)$. For $U\subseteq A$ of size $b$ put $e=\lfloor b^2/(500J)\rfloor$. We claim
 \[
  mb-\sum_{i\in A}\left|\sum_{j\in U}\chi(i-j)\right|
- \ge \frac{(m-8)b^2}{1200J}-\frac m2-4J. \tag{18}
+ \ge \frac{(m-8)b^2}{1000J}-\frac m2-4J. \tag{18}
 \]
 For $e\ge1$ apply (1) on $A,-U$ with majority signs as in Corollary~\ref{gap}. The deficit is at least
 \[
  2D\ge e(m-2t/J-4)-4J\ge
- \left(\frac{b^2}{600J}-1\right)\frac{m-8}{2}-4J,
+ \left(\frac{b^2}{500J}-1\right)\frac{m-8}{2}-4J,
 \]
 which implies (18). For $e=0$ the right side of (18) is negative.
 
 Fix $k\in \Omega$. Split the finite indices $j$ with $(S_{\Omega})_{jk}\ne0$ into sets $U_+,U_-$ of sizes $b_+,b_-$ according to the sign of $(S_{\Omega})_{jk}$. For finite $i$, $(S_{\Omega}^2)_{ik}$ is the difference of the two character sums in (18), plus a possible term from $j=\infty$. Bound all products involving $i=\infty$ or $j=\infty$ by one. Subtracting the two deficits from the trivial bound $n^2$ gives
 \[
  \sum_{i\in \Omega}|(S_{\Omega}^2)_{ik}|
- \le n^2-\frac{(m-8)(b_+^2+b_-^2)}{1200J}+m+8J
- \le n^2-\frac{x^2}{2400\cdot2.001}+18x ,
+ \le n^2-\frac{(m-8)(b_+^2+b_-^2)}{1000J}+m+8J
+ \le n^2-\frac{x^2}{2000\cdot2.001}+18x ,
 \]
 since $b_+^2+b_-^2\ge(m-1)^2/2\ge x^2/2$. By symmetry the largest absolute column sum bounds $\|S_{\Omega}^2\|_{\rm op}=\|S_{\Omega}\|_{\rm op}^2$. Therefore
 \[
- \|G[\Omega,\Omega]-I\|_{\rm op}^2\le\gamma^2-\frac1{2400\cdot2.001}+\frac{18}{10^7}
- <(0.999948)^2<\left(\frac{39999}{40001}\right)^2.
+ \|G[\Omega,\Omega]-I\|_{\rm op}^2\le\gamma^2-\frac1{2000\cdot2.001}+\frac{18}{10^7}
+ <(0.99993)^2.
 \]
-The eigenvalue ratio of $G[\Omega,\Omega]$ is therefore less than $40000$, giving (17).
+The eigenvalue ratio of $G[\Omega,\Omega]$ is therefore at most $(1+0.99993)/(1-0.99993)<170^2$, giving (17).
 \end{proof}
 
 \hd{Fourier normalizations}
@@ -624,12 +624,22 @@ In the Paley matrix of \cite[Section 2]{BMM}, take the Fourier rows indexed by z
 \]
 The appended column has inner product $1/\sqrt p$ with each finite column. Thus the Gram matrix is exactly $G$.
 
-If instead the same Fourier rows have equal weights and the $p$ finite columns are normalized to unit length, their off-diagonal inner products are $(1+\sqrt p\,\chi(i-j))/(p+1)$. The entrywise difference from the finite part of $G$ is at most $2/p$, so the operator norm difference is at most $2n/p\le 2\gamma/\sqrt p<10^{-6}$. Since $0.999949<39999/40001$, (17) holds for this variant as well.
+If instead the same Fourier rows have equal weights and the $p$ finite columns are normalized to unit length, their off-diagonal inner products are $(1+\sqrt p\,\chi(i-j))/(p+1)$. The entrywise difference from the finite part of $G$ is at most $2/p$, so the operator norm difference is at most $2n/p\le 2\gamma/\sqrt p<10^{-6}$. Thus the norm in (17) is at most $0.999931$ and the condition number is below $171$ for this variant.
+
+\section*{Formal verification}
+The companion uses Lean 4.35.0 and Mathlib. The following files in \texttt{lean/} give entry points for comparing the mathematical statements with their formal versions.\par\begingroup\raggedright
+\begin{itemize}
+\item For (1) see \texttt{explicit\_wide} in \texttt{PaleyTheoremOne.lean}. \texttt{TwoCheck.lean} uses the deduction from Theorems 1 and 6. For Corollary 3 see \texttt{ThreeCheck.lean} and \texttt{PaleyPower.lean}.
+\item \texttt{PaleyManyConstruction.lean} and \texttt{PaleyDefects.lean} give the slice argument of Lemma 4. In \texttt{FiveCheck.lean}, Lemma 5 uses coefficient arrays after clearing denominators. The identification with the rational functions of Section 4 is made on paper.
+\item \texttt{SixCheck.lean} includes the uniform bounds, the $p^{0.49}$ specialization and the clique number. \texttt{SevenCheck.lean} proves the numerical obstruction to simultaneous (A) and (B). The motivation for these tests in Section 9 is outside the formal statement.
+\item For (18) see \texttt{equation18\_wide} in \texttt{PaleyQuadratic.lean}. \texttt{FrameCheck.lean} and \texttt{FourierCheck.lean} give the frame and Fourier bounds in terms of operator norms and singular values. The companion also proves the sign of the quadratic Gauss sum used in Section 10.
+\end{itemize}
+\endgroup The verification script compiles and replays 163 proof modules. It checks the axiom dependencies of all local declarations against the standard Lean axioms of propositional extensionality, classical choice and quotient soundness.
 
 \section*{Provenance and AI disclosure}
-Sections 4 and 5 follow Cochrane \cite{C} and the note contributed by Gheorghe Hagi \cite{H}. The separate degrees and kernel enlargement in Section 7 follow \cite[Section 3]{H}. AI assistants, including OpenAI Codex, Claude, and Gemini Neon, contributed extensively to developing and checking the arguments, preparing computational tests, drafting the manuscript and reviewing revisions. The proofs have not been formalized.
+Sections 4 and 5 follow Cochrane \cite{C} and the note contributed by Gheorghe Hagi \cite{H}. The separate degrees and kernel enlargement in Section 7 follow \cite[Section 3]{H}. AI assistants, including OpenAI Codex, Claude, and Gemini Neon, contributed extensively to developing and checking the arguments, preparing computational tests, drafting the manuscript and reviewing revisions. OpenAI Codex developed the Lean companion and Gemini Neon independently rebuilt and checked it.
 \section*{Data and code availability}
-The manuscript, source and verification scripts are archived at \href{https://doi.org/10.5281/zenodo.25652876}{doi:10.5281/zenodo.25652876}. The \href{https://github.com/batchatco/paley-defects/tree/v1.0.0}{GitHub repository (v1.0.0)} includes four Python scripts and their expected outputs in \texttt{checks/}. Run \texttt{make check} to test polynomial identities, dimension counts and frame estimates.
+The manuscript, source and verification scripts are archived at \href{https://doi.org/10.5281/zenodo.25663371}{doi:10.5281/zenodo.25663371}. The \href{https://github.com/batchatco/paley-defects/tree/v1.1.0}{GitHub repository (v1.1.0)} includes four Python scripts and their expected outputs in \texttt{checks/}. See \texttt{lean/README.md} for the proof map and replay instructions. Run \texttt{make check} to test polynomial identities, dimension counts and frame estimates.
 
 \begin{thebibliography}{9}\small
 \bibitem{BMM} A. S. Bandeira, D. G. Mixon and J. Moreira, \emph{A conditional construction of restricted isometries}, Int. Math. Res. Not. IMRN 2017 (2017), 372--381. \href{https://doi.org/10.1093/imrn/rnv385}{doi:10.1093/imrn/rnv385}.

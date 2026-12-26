@@ -1,4 +1,4 @@
-Lemma 5(i), normalized left lower and right upper bounds: 651284/105075 1078772/180075
+Lemma 5(i), normalized left lower and right upper bounds: 448468/146125 126852/42025
 Theorem 1 and Corollary 3 numerical constants: PASS
 Corollary 3 full-field trimming cases: 7036
 Falling factorial identity (8), integer tests: 127716
