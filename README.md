@@ -32,7 +32,14 @@ The paper includes the grid proofs and builds on [Cochrane](https://arxiv.org/ab
 
 [Lean verification](https://github.com/batchatco/paley-defects/actions/workflows/lean.yml) runs on GitHub-hosted Linux runners for pushes, pull requests and manual runs. It uses the pinned Lean toolchain and Mathlib dependencies, builds every local proof module from source, replays each with `leanchecker` and runs both axiom audits. It also compares the complete standard output of `lean/verify.sh` with [the saved transcript](lean/replay.txt).
 
-The badge tracks `main`. The workflow was added after v1.1.0. The [tagged Lean directory](https://github.com/batchatco/paley-defects/tree/v1.1.0/lean) has Git tree ID `ccc469864108e43b79fead9e21ff5c31a0d73956`. Each job reports the tree it checked so readers can compare it with that release.
+The badge tracks `main`. CI was added after v1.1.0. On GitHub the v1.1.0 verifier compiled and replayed every module, then reached its memory limit loading the combined audit. The current verifier allows 8192 MB for the two audits and retains the 3800 MB limit for individual proofs. The Lean sources, audit criteria and expected transcript are unchanged.
+
+The job summary gives a digest covering all 165 tracked `.lean` files, including both audits. For [v1.1.0](https://github.com/batchatco/paley-defects/tree/v1.1.0/lean) the digest is `1d8d057273d2dde948912e23b697094114062c584686f46d0b750c27c62f0760`. Reproduce it from the root of a clean Git checkout with GNU coreutils.
+
+```bash
+cd lean
+git ls-files -z -- '*.lean' | xargs -0 sha256sum | sha256sum
+```
 
 The [proof map](lean/README.md) links the statements to Lean declarations and gives the commands for a fresh build, kernel replay and axiom audit. Lemma 5 uses coefficient arrays after clearing denominators. Theorem 7 formalizes the numerical obstruction to satisfying (A) and (B) simultaneously. The discussion motivating that test is outside the formal statement.
 

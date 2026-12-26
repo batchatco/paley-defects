@@ -25,6 +25,7 @@ jobs:
       - name: Verify source manifest
         run: |
           git rev-parse HEAD:lean
+          git ls-files -z -- '*.lean' | xargs -0 sha256sum | sha256sum | cut -d' ' -f1 > "$RUNNER_TEMP/sources.sha256"
           sha256sum --quiet -c SHA256SUMS
 
       - name: Install elan and the pinned Lean toolchain
@@ -60,7 +61,8 @@ jobs:
           {
             echo '### Lean verification passed'
             echo
-            echo "- Proof tree $(git rev-parse HEAD:lean)"
+            echo "- Lean directory tree $(git rev-parse HEAD:lean)"
+            echo "- Lean source digest $(cat "$RUNNER_TEMP/sources.sha256")"
             echo "- $(grep -c '^compiled ' "$actual") modules compiled and $(grep -c '^replaying ' "$actual") replayed"
             echo "- $(grep -c "^'" "$actual") named axiom checks"
             echo "- $summary"
