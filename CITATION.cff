@@ -4,6 +4,8 @@ title: "Verification scripts for Quantitative gaps in bilinear character sums ov
 type: software
 version: "1.0.0"
 license: MIT
+repository-code: "https://github.com/batchatco/paley-defects"
+date-released: "2026-12-26"
 authors:
   - family-names: Taylor
     given-names: Bradley Arthur
@@ -16,4 +18,6 @@ preferred-citation:
       given-names: Bradley Arthur
       orcid: "https://orcid.org/0009-0006-5164-4676"
   year: 2026
+  doi: "10.5281/zenodo.25652876"
+  url: "https://doi.org/10.5281/zenodo.25652876"
   notes: "Preprint, revision 4, 26 December 2026."

@@ -2,9 +2,11 @@
 
 [Bradley Arthur Taylor](https://orcid.org/0009-0006-5164-4676) · 26 December 2026
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652875.svg)](https://doi.org/10.5281/zenodo.25652875)
+
 [Read the preprint](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Verification scripts](checks/)
 
-The first public release package (v1.0.0) contains manuscript Revision 4. The version number tracks the distribution. The revision number identifies the mathematical text.
+[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25652876) archives manuscript Revision 4 and the [tagged source](https://github.com/batchatco/paley-defects/tree/v1.0.0). The manuscript on `main` adds links to the archive and source on page 14. The mathematical text is unchanged.
 
 ## Results
 
@@ -30,7 +32,7 @@ From the repository root use Python 3.10 or later with assertions enabled, GNU M
     sha256sum -c SHA256SUMS
     make check
 
-The first command checks the archived manuscript, code and expected outputs. The second compares each script’s output with its matching text file. No differences are expected.
+The first command checks the included manuscript, code and expected outputs. The second compares each script’s output with its matching text file. No differences are expected.
 
 | Script | Scope |
 | --- | --- |
@@ -41,11 +43,28 @@ The first command checks the archived manuscript, code and expected outputs. The
 
 ## Build the manuscript
 
-Run `make local` with a local TeX Live installation or `make` with Podman and a local TeX Live image. Both targets run pdfLaTeX twice without shell escape, writing `tmp/pdfs/main.pdf`. The archived PDF remains unchanged. The bibliography is inline. The manuscript uses newpxtext, newpxmath, fancyhdr, titlesec, microtype, xcolor, hyperref, geometry, amsthm and amsmath. The distributed PDF was built with TeX Live 2026.
+Run `make local` with a local TeX Live installation or `make` with Podman and a local TeX Live image. Both targets run pdfLaTeX twice without shell escape, writing `tmp/pdfs/main.pdf`. The PDF in `paper/` remains unchanged. The bibliography is inline. The manuscript uses newpxtext, newpxmath, fancyhdr, titlesec, microtype, xcolor, hyperref, geometry, amsthm and amsmath. The distributed PDF was built with TeX Live 2026.
 
 ## Provenance and AI disclosure
 
 Bradley Arthur Taylor directed the investigation toward the Paley graph problem and coordinated successive rounds of review. AI assistants, including OpenAI Codex and Claude, contributed extensively to developing and checking the arguments, preparing computational tests, drafting the manuscript and reviewing revisions. The Python checks cover finite examples and arithmetic estimates. The proofs have not been formalized.
+
+## Citation
+
+For the exact release used here, cite [version 1.0.0](https://doi.org/10.5281/zenodo.25652876). The [all-versions DOI](https://doi.org/10.5281/zenodo.25652875) resolves to the latest release.
+
+```bibtex
+@misc{taylor2026paley,
+  author       = {Taylor, Bradley Arthur},
+  title        = {Quantitative gaps in bilinear character sums over prime fields},
+  year         = {2026},
+  publisher    = {Zenodo},
+  howpublished = {Preprint},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25652876},
+  url          = {https://doi.org/10.5281/zenodo.25652876}
+}
+```
 
 ## Licenses
 
