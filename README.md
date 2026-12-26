@@ -6,7 +6,7 @@
 
 [Read the preprint](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Verification scripts](checks/)
 
-[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25652876) archives manuscript Revision 4 and the [tagged source](https://github.com/batchatco/paley-defects/tree/v1.0.0). The manuscript on `main` adds links to the archive and source on page 14. The mathematical text is unchanged.
+[Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25652876) archives manuscript Revision 4 and the [tagged source](https://github.com/batchatco/paley-defects/tree/v1.0.0). The manuscript on `main` adds archive and source links and names the AI assistants on page 14. The mathematical text is unchanged.
 
 ## Results
 
@@ -47,7 +47,7 @@ Run `make local` with a local TeX Live installation or `make` with Podman and a 
 
 ## Provenance and AI disclosure
 
-Bradley Arthur Taylor directed the investigation toward the Paley graph problem and coordinated successive rounds of review. AI assistants, including OpenAI Codex and Claude, contributed extensively to developing and checking the arguments, preparing computational tests, drafting the manuscript and reviewing revisions. The Python checks cover finite examples and arithmetic estimates. The proofs have not been formalized.
+Bradley Arthur Taylor directed the investigation toward the Paley graph problem and coordinated successive rounds of review. AI assistants, including OpenAI Codex, Claude, and Gemini Neon, contributed extensively to developing and checking the arguments, preparing computational tests, drafting the manuscript and reviewing revisions. The Python checks cover finite examples and arithmetic estimates. The proofs have not been formalized.
 
 ## Citation
 
