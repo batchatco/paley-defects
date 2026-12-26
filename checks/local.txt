@@ -1,0 +1,7 @@
+p,t,d,J (7, 2, 2, 3) {'zero': 15, 'needs_mask': 72, 'bad': 120, 'good': 12}
+p,t,d,J (11, 5, 3, 4) {'zero': 182, 'needs_mask': 1000, 'bad': 2230, 'good': 250}
+p,t,d,J (13, 4, 3, 4) {'zero': 183, 'needs_mask': 3456, 'bad': 6216, 'good': 192}
+p,t,d,J (7, 3, 4, 3) {'zero': 350, 'needs_mask': 1296, 'bad': 4290, 'good': 162}
+d,e,J (2, 5, 3) nullities from r=0 through e+1 [75, 48, 27, 12, 3, 0, 0]
+d,e,J (3, 3, 3) nullities from r=0 through e+1 [81, 24, 3, 0, 0]
+d,e,J (4, 2, 3) nullities from r=0 through e+1 [48, 3, 0, 0]

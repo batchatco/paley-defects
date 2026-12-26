@@ -1,0 +1,10 @@
+/tmp/
+checks/*.actual
+__pycache__/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+.DS_Store

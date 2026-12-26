@@ -1,0 +1,640 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=27mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm,newpxtext,newpxmath,microtype,fancyhdr,xcolor}
+\definecolor{accent}{HTML}{185957}
+\definecolor{ink}{HTML}{192934}
+\definecolor{muted}{HTML}{465766}
+\usepackage[colorlinks,linkcolor=accent,urlcolor=accent,citecolor=accent,
+pdftitle={Quantitative gaps in bilinear character sums over prime fields},
+pdfauthor={Bradley Arthur Taylor}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}Bilinear character sums over prime fields}
+\fancyhead[R]{\small\sffamily\color{muted}Bradley Arthur Taylor}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Preprint \quad $\cdot$ \quad Revision 4 \quad $\cdot$ \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\color{accent}\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\usepackage{titlesec}
+\titleformat{\section}{\sffamily\large\bfseries\color{accent}}{\thesection.}{.55em}{}
+\titlespacing*{\section}{0pt}{11pt plus 3pt minus 2pt}{5pt}
+\setlength\parindent{1.1em}
+\setlength\parskip{2pt plus 1pt}
+\setlength\emergencystretch{1.2em}
+\widowpenalty=10000 \clubpenalty=10000 \raggedbottom
+\newtheoremstyle{paper}{6pt}{5pt}{\itshape}{}{\sffamily\bfseries\color{accent}}{.}{.5em}{}
+\theoremstyle{paper}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\F}{\mathbb F_p}
+\newcommand{\V}{\mathcal V}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\partial}
+\newcommand{\hd}[1]{\par\noindent\textbf{#1.}\enspace}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\bfx}{\mathbf x}
+\newcommand{\bfU}{\mathbf U}
+\newcommand{\bfi}{\mathbf i}
+\newcommand{\bfv}{\mathbf v}
+\newcommand{\gap}{\operatorname{gap}}
+\begin{document}
+\thispagestyle{fancy}
+{\sffamily\bfseries\fontsize{21pt}{24pt}\selectfont\color{ink}\noindent
+Quantitative gaps in bilinear character sums\\over prime fields\par}
+\vspace{6pt}
+{\noindent\sffamily\bfseries Bradley Arthur Taylor\par}
+\vspace{5pt}
+\begin{small}
+\noindent\textbf{\color{accent}Abstract.}
+Let $\chi$ be the quadratic character of $\F$ and let $A,B\subseteq\F$ have sizes $m,n$.
+If $m,n\to\infty$ and $mn\ge cp$ for fixed $c>0$, we prove
+\[
+ \sum_{a\in A}\left|\sum_{b\in B}\chi(a+b)\right|
+ \le \left(1-\frac{\min(2c,1)}{4800}+o(1)\right)mn .
+\]
+More generally, let $\chi$ have any fixed order $k\ge2$. For $m,n\ge p^\gamma$ with $1/3<\gamma<1/2$ the relative gap is at least $\exp(-O_\gamma((\log p)^{1/3}))$. In particular, for $m,n\ge p^{0.49}$ and sufficiently large $p$,
+\[
+ 1-\frac{1}{mn}\sum_{a\in A}\left|\sum_{b\in B}\chi(a+b)\right|\ge \exp\!\left(-0.70(\log p)^{1/3}\right).
+\]
+We also obtain $\omega(G_p)<p^{1/3}\exp(0.595(\log p)^{1/3})$ for large prime Paley graphs. For the Paley equiangular tight frame, every submatrix of at most $\lfloor(1+1/20000)\sqrt p\rfloor$ columns has condition number below $200$ for primes $p\equiv1\pmod4$ with $p\ge10^{14}$.
+\par\end{small}
+\vspace{3pt}\noindent{\color{muted}\rule{\linewidth}{.3pt}}
+\section{Results}
+Let $p$ be an odd prime. Take nonempty $A,B\subseteq\F$ of sizes $m,n$. Fix a proper subgroup $H\subset\F^\times$ of order $t$, and choose $c_a\in\F^\times$ separately for each $a\in A$. Count the exceptions by
+\[
+ r_a=\#\{b\in B:a+b\notin c_aH\cup\{0\}\},\qquad D=\sum_{a\in A}r_a .
+\]
+A zero is never counted. For squares, $D$ counts entries with the wrong nonzero sign. Taking $B$ to be the negative of a vertex set gives the difference convention for Paley graphs.
+
+\begin{thm}\label{explicit}
+If $e,J$ are positive integers with $n\le J\le t/100$ and $eJ\le n^2/600$, then
+\[
+ D\ \ge\ \frac e2\left(m-\frac{2t}J-4-\frac{4J}e\right). \tag{1}
+\]
+In particular $D\ge (mn)^2/(30000t)$ if $mn\le t$, $m\ge500$, $mn^2\ge6000t$ and $m^3n^2\ge 2000000t^2$. These conditions hold for $20t^{2/5}\le m=n\le\sqrt t$.
+\end{thm}
+
+\begin{thm}\label{asym}
+Fix an integer $d\ge2$ and $\eta>0$. Suppose $mn\le t$, $mn^d\ge t^{1+\eta}$ and $m^{2d-1}n^d\ge t^{d+\eta}$. Then, for all sufficiently large $t$,
+\[
+ D\gg_{d,\eta} mn\left(\frac{mn}t\right)^{1/(d-1)} . \tag{2}
+\]
+In particular the estimate holds for $t^{d/(3d-1)+\eta}\le m=n\le\sqrt t$, after decreasing $\eta$ in the hypotheses if necessary.
+\end{thm}
+
+\hd{Context}
+Cochrane \cite[Proposition 1.3]{C} rules out $A+B\subseteq H\cup\{0\}$ for $\min(m,n)\ge10t^{2/5}$. Hagi \cite[Sections 1--2]{H} obtains an exponent tending to $1/3$ for prime Paley cliques. We prove the grid estimates used here in full and adapt them to count exceptions. We retain the elementary fixed-dimensional proof of Theorem~\ref{asym} because it gives (2) and (3) without the kernel enlargement in Section 7. Theorems~\ref{explicit} and~\ref{growing} together imply (2). Section 10 uses only Theorem~\ref{explicit} for its character estimate.
+
+\newpage
+\section{Consequences for character sums}
+Let $\chi$ be a nontrivial multiplicative character of fixed order $k$, extended by zero. Put $H=\ker\chi$, so $t=(p-1)/k$, and define
+\[
+ \gap_\chi(A,B)=mn-\sum_{a\in A}\left|\sum_{b\in B}\chi(a+b)\right|.
+\]
+The second moment gives $\sum_a|\sum_b\chi(a+b)|\le\sqrt{mn(p-n)}$ by Cauchy--Schwarz and completion to all rows. Distinct translates have inner product $-1$ since $(a+b)/(a+b')$ runs through $\F\setminus\{1\}$ for $a\ne-b'$, $b\ne b'$. This estimate gives no fixed gap when $mn\le p$ and $n=o(p)$.
+\begin{cor}\label{gap}
+For $m,n\to\infty$ and $mn\ge cp$ with fixed $c>0$,
+\[
+ \frac{\gap_\chi(A,B)}{mn}
+ \ge \frac{\sin^2(\pi/k)}{9600}\min(kc,1)-o(1).
+\]
+For $k=2$ the factor $1/9600$ can be replaced by $1/4800$. For every fixed $\rho,\eps>0$ and $m,n\ge p^{1/3+\rho}$,
+\[
+ \gap_\chi(A,B)\gg_{k,\rho,\eps} mn p^{-\eps}. \tag{3}
+\]
+\end{cor}
+\begin{proof}
+In row $a$ select a most frequent nonzero character value and its coset, choosing any coset if necessary. Let $z$ be the number of zeros in this row, $l=n-z$ and $S$ its character sum. With $n_j$ the multiplicities of the $k$ phases, $r_a=l-\max n_j$. Squaring gives
+\[
+ l^2-|S|^2\ge 2\sin^2(\pi/k)\Big(l^2-\sum_j n_j^2\Big)
+ \ge 2\sin^2(\pi/k)\,l r_a.
+\]
+Thus $n-|S|\ge z+\sin^2(\pi/k)r_a$, also when $l=0$. For $k=2$ the exact deficit is $z+2r_a$.
+
+For any smaller sizes $m',n'$ retain the original row targets. Independent uniform subsets have expected defect count $Dm'n'/(mn)$, so any lower bound on the defect fraction for these sizes transfers to $A,B$.
+Take $s=\min(1,\sqrt{t/(mn)})$ and $m'=\lfloor sm\rfloor$, $n'=\lfloor sn\rfloor$. When $s<1$, the bounds $m,n\le p$ give
+\[
+ (sm)^2=\frac{(p-1)m}{kn}\ge\frac{m}{2k},\qquad
+ (sn)^2=\frac{(p-1)n}{km}\ge\frac{n}{2k}.
+\]
+Thus both sizes diverge and $m'n'=(1+o(1))\min(mn,t)$. Apply (1) with
+\[
+ J=\lceil4t/m'\rceil,\qquad e=\lfloor(n')^2/(600J)\rfloor.
+\]
+Here $n'\le J\le t/100$ eventually, $J\asymp_{c,k} n'$, $e\sim m'(n')^2/(2400t)$ and $J/e=O_{c,k}(1)$. The bracket is at least $m'/2-O_{c,k}(1)$, giving the fraction $m'n'/(9600t)-o(1)$.
+
+For (3) take $0<\rho<1/6$, the remaining range following from the first assertion. Trim to $M=\min(m,n,\lfloor\sqrt t\rfloor)$ on both sides. Choose $d$ with
+\[
+ d/(3d-1)<1/3+\rho,\qquad (1/3-2\rho)/(d-1)<\eps.
+\]
+Now (2) applies with a sufficiently small fixed $\eta$, and $(M^2/t)^{1/(d-1)}\gg p^{-\eps}$.
+\end{proof}
+
+\section{An auxiliary polynomial with prescribed zeros}
+Put $K=\F(T)$, with $T$ indeterminate, and let $v_1,\dots,v_d$ be independent variables. Write $U_i=T+v_i$ and
+\[
+ W_j=[Z^j]\prod_{i=1}^d(U_i-Z)^{-t},\qquad
+ \V_d(e,J)=\operatorname{span}_K\{\bfv^{\bfi}W_j:0\le i_\ell<e,\ 0\le j<J\}.
+\]
+Evaluation means specializing $\bfv$ to $B^d$ over $K$. Say the grid separates these functions from polynomials if no nonzero $F\in\V_d(e,J)$ agrees on the grid with a polynomial over $K$ of degree $<e$ in each $v_i$.
+
+\begin{lem}\label{slice}
+Suppose $1\le e<n$, $J<p$ and the grid separates. With $x_+=\max(x,0)$ one has
+\[
+ J\sum_{a\in A}(e-r_a)_+^d
+ \le d(t+J)e^d+dJ\left(e^d+(J-1)\big(e^d-(e-1)^d\big)\right). \tag{4}
+\]
+In particular
+\[
+ D\ge\frac ed\left(m-\frac{dt}J-2d-\frac{d^2J}e\right). \tag{5}
+\]
+\end{lem}
+\begin{proof}
+We first reduce to a short generating list over $\F[T]$. For ${\Psi}(Z)=\prod_i(U_i-Z)$ the series $W={\Psi}^{-t}$ satisfies ${\Psi}W'=-t{\Psi}'W$. Comparing coefficients at $Z^{j-1}$ expresses $j(\prod_i U_i) W_j$ in terms of earlier $W$'s with multipliers of individual degrees at most one in $\bfv$. Replacing $\prod U_i$ by $\prod v_i$ on the left produces only lower total degrees at the same order. Since $0<j<J<p$, induction on $j$ and then total degree leaves all $e^d$ monomials at order zero and only those with some exponent zero at each later order. Thus we have a list $M_1,\ldots,M_L$ with
+\[
+ L=e^d+(J-1)(e^d-(e-1)^d).
+\]
+No individual degree has increased during reduction. This is the multivariable version of \cite[(3.4)--(3.5)]{C}.
+
+Set $\Pi=\prod_{a\in A}(T-a)^J$, $z=T-T^p$. Choose ${\mathcal C}\in\F[T]$ by the Chinese remainder theorem with ${\mathcal C}\equiv c_a^{dt}\pmod{(T-a)^J}$ for every $a$. Start with $Q\in\F[T,\bfv]$ of $T$-degree $<mJ$ and individual $v_i$-degrees $<e$. For each exceptional pair $(a,b)$ require
+\[
+ Q(T,v_1,\ldots,v_{i-1},b,v_{i+1},\ldots,v_d)=0\bmod (T-a)^J
+ \quad(1\le i\le d). \tag{6}
+\]
+Modulo $(T-a)^J$, each variable contributes the factor $\prod_b(v_i-b)$ over the $r_a$ exceptions. This follows by monic division and the unit differences of the roots. Applying this one variable at a time gives exactly $J(e-r_a)_+^d$ free scalar coefficients. By the Chinese remainder theorem these dimensions add over $a$.
+
+Require $\deg_T Q<mJ-d(t+J)$, at cost at most $d(t+J)e^d$. Express ${\mathcal C}Q\sum_{j<J}z^jW_j$ in the list and reduce its coefficients modulo $\Pi$. Denote the resulting function by $F$. Require each reduced coefficient to have degree $<mJ-dJ$, at cost at most $dJL$. If (4) fails, the two degree cutoffs are positive and there is a nonzero $Q$ meeting every requirement.
+
+Clear by ${\mathcal D}=\prod U_i^{t+J}$ before evaluating. For each $a$ we have the polynomial congruence
+\[
+ {\mathcal D}(Q-F)\equiv Q\left({\mathcal D}-{\mathcal C}\sum_{j<J}z^j {\mathcal D}W_j\right)\pmod{(T-a)^J}.
+\]
+At a grid point, (6) kills the expression if any coordinate is exceptional. If $a+v_i=0$, each term of ${\mathcal D}W_j$ contains $U_i^{J-j}$ and $z^j$ supplies the remaining multiplicity. Otherwise, when every coordinate is good and nonzero, substitute $z\equiv T-a$ into the truncated series. The resulting product is $\prod_i(a+v_i)^{-t}=c_a^{-dt}$. Thus $\Pi$ divides the evaluated difference after clearing.
+
+At a grid point ${\mathcal D}$ has degree $d(t+J)$ and each ${\mathcal D}M_\nu$ has degree at most $dJ$ in $T$, as the $v_i$ are now constants. Both cleared sides have degree $<mJ$, so $Q=F$ there. The individual degrees of $Q$ are $<n$, whence interpolation gives $F\ne0$. This contradicts separation and proves (4). Finally $(e-r)_+^d\ge e^d-de^{d-1}r$ and $e^d-(e-1)^d\le de^{d-1}$ imply (5).
+\end{proof}
+
+\section{Separation on a grid}
+Part (i) follows from \cite[Lemma 4.1]{C} after changing signs of the grid labels. Part (ii) uses the fixed-dimensional descent of \cite[Section 2]{H}, allowing the order $t$ to vary. In Sections 4 and 5, $k$ indexes the dimension of a grid.
+
+\begin{lem}\label{grid}
+The grid separates in either of the following regimes.
+\begin{itemize}
+\item[(i)] $d=2$, $n\le J\le t/100$ and $eJ\le n^2/600$.
+\item[(ii)] $d\ge2$ is fixed, $n\to\infty$, $e=o(n)$, $e=o(J)$, $J=o(t)$ and $Je^{d-1}=o(n^d)$. Here the assertion holds eventually along every such sequence.
+\end{itemize}
+\end{lem}
+
+\hd{Many relations from one agreement}
+Suppose a nonzero $F\in\V_d(e,J)$ agrees with a polynomial of the indicated degrees. The $Je^{d-1}$ functions
+\[
+ v_2^{i_2}\cdots v_d^{i_d}\dd_T^j F,\qquad 0\le i_\ell<e,\quad 0\le j<J,
+\]
+belong to $\V_d(2e,2J)$ since $\dd_T W_j=-(j+1)W_{j+1}$ at fixed $\bfv$. All powers of $U_1$ in $F$ are negative because $e<t$. Its pole order at $U_1=0$ is between $1$ and $t+J-1$, increasing by one at each differentiation since $t+2J<p$. In a dependence the largest derivative order has leading coefficient multiplied by a nonzero polynomial in $v_2,\ldots,v_d$. This proves independence over $K$. Evaluation commutes with differentiation, so the images span at most $(2e)^d$ dimensions. We have at least $Je^{d-1}-(2e)^d$ independent grid relations.
+
+\hd{Normalized coefficients}
+Write $x_i=U_i^{-1}$, $s=p-t+2e-1$, $b=d(2e-1)$ and $R=2J+2de$. For $k\le d$ consider
+\[
+ \LL_k(b,R)=\left\{\sum_{|\lambda|<R} c_s(\lambda) f_{|\lambda|}(\lambda)\bfx^\lambda:
+ \quad c_s(\lambda)=\prod_i\binom{s}{\lambda_i},\quad
+ f_j\in K[X_1,\ldots,X_k],\quad\deg f_j\le b\right\}.
+\]
+Here $|\lambda|$ is the sum of nonnegative coordinates. Evaluation uses $x_i=(T+v_i)^{-1}$ on $B^k$. Denote the kernel dimension by $\nu_k(b,R)$. On each layer eliminate one coordinate, giving
+\[
+ a_k=a_k(b,R):=\dim_K\LL_k(b,R)\le R\binom{b+k-1}{k-1}\le C_k R b^{k-1}. \tag{7}
+\]
+Removing the common factor $\prod x_i^{t-2e+1}$ embeds $\V_d(2e,2J)$ into $\LL_d(b,R)$ with unchanged kernel. Indeed one can use $\bfU^{\bfi}$ in place of $\bfv^{\bfi}$ over $K$. The reduced generator, up to sign, is
+\[
+ \bfx^{\ell}\sum_{|\gamma|=j}\prod_i\binom{p-t}{\gamma_i}\bfx^\gamma,
+ \qquad \ell_i=2e-1-i_i.
+\]
+This uses $(1-X)^{-t}=(1-X)^{p-t}\bmod X^p$. On dividing the coefficients by $c_s$, use the falling factorial identity
+\[
+ \frac{\binom{s-h}{z-i}}{\binom{s}{z}}
+ =\frac{(z)_i(s-z)_{h-i}}{(s)_h},\qquad
+ (z)_i=z(z-1)\cdots(z-i+1), \quad 0\le i\le h . \tag{8}
+\]
+Negative lower indices give zero. Taking $h=2e-1$ gives total degree at most $b$. All indices are below $p$ and the divisors are units. In particular $R<s$ and $s+R<p$ in both regimes.
+
+\section{Descent and the numerical bounds}
+Here is a common estimate for the normalized spaces. Keep $s$ fixed during descent. Assume $2\le k\le d$, $R>n$, $R<s$, $s+R<p$. Choose positive integers $P,N,M$ satisfying
+\[
+ P+b<p,\quad (k-1)b<n,\quad b<N,\quad
+ 3N+(k-1)b\le M<R,\quad
+ (n-b)(N-b)>(b+1)(P+b).
+\]
+Then, writing $\nu=\nu_k(b,R)$,
+\[
+ \frac{(P+1)\nu-kR a_k}{\lceil R/N\rceil}
+ \ \le\ 2(k-1)M a_{k-1}(b,M)+nM\nu_{k-1}(b,M). \tag{9}
+\]
+
+
+\hd{Proof of (9)}
+Fix a basis of $\LL_k$ chosen from generators over $\F$, and allow coefficients in $\F[T]$ of degree $\le P$. Imposing the grid relations costs at most $(a_k-\nu)(P+1+kR)$ scalar conditions. Indeed it suffices to impose independent evaluation rows over $K$, clearing by $\prod_i(T+v_i)^R$. The solution space thus has dimension at least $(P+1)\nu-kRa_k$ over $\F$. All $f_j$ can be taken with coefficient degrees $\le P$ in $T$.
+
+Filter by total $\bfx$-degree in blocks of length $N$. For one step, a complement of the preceding subspace has dimension at least the left side of (9), and every nonzero member $V$ there has degree $q$ with $q_0-N<q\le q_0<R$ for a common $q_0$. Put $z=T-T^p$, $\bfx=(X,\mathbf y)$ and define
+\[
+ {\mathcal R}(T,\mathbf y)=\operatorname{rem}_{\prod_{u\in B}(T+u)^M}
+ \big[z^{q_0}V(T,z^{-1},\mathbf y)\big].
+\]
+Only nonnegative powers of $z$ occur and the coefficient of $\mathbf y^\beta$ is divisible before reduction by $z^{|\beta|}$. Hence $\deg_{\mathbf y} {\mathcal R}<M$. For $|\beta|=h<M$, its coefficient divided by $c_s(\beta)$ is the remainder of
+\[
+ \sum_{i=0}^{q_0-h}\binom{s}{i}z^{q_0-i}f_{i+h}(i,\beta).
+\]
+Here $f_j$ can be set to zero above the degree of $V$. Each $T$-coefficient of ${\mathcal R}$ therefore belongs to the normalized space in $k-1$ variables with cutoff $M$.
+
+Require $\deg_T {\mathcal R}<nM-2(k-1)M$, at the first cost on the right of (9). Then ${\mathcal R}$ vanishes on the smaller grid. After evaluation clear by $\prod_{i=2}^k(T+v_i)^{2M}$, giving degree $<nM$. At $T=-u$, if some $v_i=u$, the clearing alone supplies multiplicity $M$. Otherwise all denominators are units, so use $z\equiv T+u\bmod (T+u)^M$ and the original grid relation of $V$. This proves the vanishing. A choice of $\nu_{k-1}(b,M)$ monomial coordinates is injective on the kernel over $K$, by a nonzero minor. Each such coordinate has degree $<nM$ in $T$. Forcing ${\mathcal R}=0$ thus costs at most the second term of (9).
+
+If (9) fails, choose a nonzero $V$ with ${\mathcal R}=0$. Its degree $q$ is at least $n$ by grid interpolation. Set $U=T+u$. For every $u\in B$ we have
+\[
+ U^{q_0}V(T,U^{-1},\mathbf y)\equiv0\bmod U^M. \tag{10}
+\]
+Write $\mathbf y=(Y,\mathbf w)$. On the hyperplane of sum $q$, interpolate $f_q$ in all but its second variable. Some $i\in[0,b]$ and $\beta\in[0,b]^{k-2}$ have $f_q(i,q-i-|\beta|,\beta)\ne0$, with integer coordinates. This uses $q\ge n>(k-1)b$ and the fact that the top layer is nonzero. Set $q'=q-|\beta|$ and
+\[
+ G_j(T,u)=\sum_{a=0}^{q'-j} U^a\binom{s}{q'-j-a}
+ f_{q-a}(q'-j-a,j,\beta),\qquad 0\le j\le q'.
+\]
+By (10), $U^N\mid G_j$ for $j\le\min(q',N+b)$. Indeed the coefficient of $Y^j\mathbf w^\beta$ is $G_j$ times a unit and $U^{q_0-q+j+|\beta|}$, whose exponent is at most $2N-1+(k-1)b$.
+
+The divisibility propagates to all $j$. Modulo $U^N$ keep only $a<N$ and divide by $\binom{s+N}{q'-j}$. By (8) the resulting expression is a polynomial in $j$ of degree $\le N+b$. Terms with $a>q'-j$ vanish by the falling factorial. When $q'\ge N+b$, interpolate at $0,\ldots,N+b$ over $\F[T]/(U^N)$ using unit differences. Otherwise all required values were already covered.
+
+\par\noindent Take $j=q'-i$ and regard $G_j$ as a polynomial in $T,u$. It is nonzero at $u=-T$ by the choice of $i,\beta$. Its degrees in $u,T$ are at most $b,P+b$ respectively. A basis $h_1,\ldots,h_\ell$ of the $\F$-span of its coefficients in $u$ has size $\ell\le b+1$. Its Wronskian $\det(h_j^{(i-1)}(T))_{1\le i,j\le\ell}$ is nonzero, since a basis of distinct degrees below $p$ has a nonvanishing leading Vandermonde determinant. For at least $n-b$ values $u\in B$, $G_j(T,u)$ is nonzero and may be taken as the first basis element. This changes the Wronskian by a nonzero constant, and its first column is divisible by $(T+u)^{N-\ell+1}$. The Wronskian therefore has degree at least $(n-b)(N-b)$ and at most $(b+1)(P+b)$, a contradiction. This proves (9).
+
+\hd{Fixed dimension}
+We prove $\nu_k(b,R)=o(Rb^{k-1})$ for fixed $k$ when $b=o(n)$, $R=o(t)$, $Rb^{k-1}=o(n^k)$, with $b\ge1$ and $s$ as above. For $R\le n$ this follows by interpolation, which also settles $k=1$. If $\nu_k\ge\delta Rb^{k-1}$ along a subsequence, take $P=\lceil C R\rceil$ with $C>\max(1,2kC_k/\delta)$, $N=\lceil100kbP/n\rceil$, $M=4N$. We have $M=o(R)$ and $Mb^{k-2}\ll Rb^{k-1}/n=o(n^{k-1})$. The hypotheses of (9) hold eventually since $N\ge100kb$, $P\ge n$ and $P+b=o(t)$. Its left side is $\gg PNb^{k-1}$. By induction the right side is $O_k(M^2b^{k-2})+o(nM^2b^{k-2})=o(PNb^{k-1})$, a contradiction. For $k=d$, this contradicts the $Je^{d-1}-(2e)^d$ relations in Section 4, proving Lemma \ref{grid}(ii).
+
+\hd{Two variables}
+Here $n\ge600$, $e\le n/600$, $b=4e-2$, $R=2J+4e$. Set
+\[
+ P=47J,\qquad N=\lfloor197eJ/n\rfloor,\qquad M=3N+b.
+\]
+Then $196eJ/n\le N\le197eJ/n$, $M\le595n/600<n\le J$ and $P+b<p$. Also $(n-b)(N-b)\ge(1-4/600)192eJ>190eJ$ while $(b+1)(P+b)<189eJ$. Thus (9) applies. Its right side is at most $2M^2$ by univariate interpolation. The relations give $\nu_2\ge Je-4e^2$. As $a_2\le4eR$ the left side is at least
+\[
+ \frac{47(1-4/600)-8(2+4/600)^2}{2+201/600}\,JeN>6.19\,JeN .
+\]
+But $2M^2\le 2(3+4/196)^2(197/600)JeN<6JeN$. This proves Lemma~\ref{grid}.
+
+\section{Choice of parameters}
+\begin{proof}[Proof of Theorem \ref{explicit}]
+Lemma \ref{grid}(i) and (5) give (1). Take $J=\lceil4t/m\rceil$ and $e=\lfloor n^2/(600J)\rfloor$. Then $n\le J\le5t/m\le t/100$ and $e\ge mn^2/(6000t)$, using $mn^2\ge6000t$. Thus $2t/J\le m/2$ and $4J/e\le120000t^2/(m^2n^2)\le0.06m$. The bracket in (1) exceeds $0.4m$, as claimed. For the indicated balanced range $n^5\ge20^5t^2$ and $t\ge n^2$ imply $n\ge20^5$ and $n^3/t\ge20^{5/2}\sqrt n$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{asym}]
+If (2) fails, take a sequence with $D=o(me_*)$, where
+\[
+ e_*=n(mn/t)^{1/(d-1)},\qquad J=\lceil4dt/m\rceil .
+\]
+Here $m\to\infty$ since $m^{2d-1}n^d\le m^{d-1}t^d$. Also $e_*\le n\le J$, $J=o(t)$ and
+\[
+ \frac{J}{m e_*}\ll_d
+ \left(\frac{t^d}{m^{2d-1}n^d}\right)^{1/(d-1)}=o(1).
+\]
+We have $e_*^{d-1}=mn^d/t\ge t^\eta$. Thus
+\[
+ e=\left\lceil\sqrt{e_*\max(1,J/m,D/m)}\right\rceil
+\]
+satisfies $e=o(e_*)$, $J=o(me)$ and $D=o(me)$. As $Je_*^{d-1}=O_d(n^d)$, Lemma \ref{grid}(ii) applies. Now (5) gives $D\ge(3/4-o(1))me/d$, a contradiction.
+\end{proof}
+
+\newpage
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 2pt minus 2pt}
+\section{A cube-root logarithmic bound}
+We now increase the number of variables. All logarithms are natural.
+\begin{thm}\label{growing}
+Set $X=\log(t/(mn))$, $Y=X^{1/3}$ and $C_*=(12\log 4)^{1/3}$. Fix $C>C_*$. Along any sequence with
+\[
+ X\to\infty,\qquad \min\{\log n,\log(m^2n/t)\}\ge CY,
+\]
+we have $D\ge mn\exp(-CY)$ eventually. In particular, for any character $\chi$ of fixed order $k\ge2$, any fixed $1/3<\gamma<1/2$ and $\lambda>(12(1-2\gamma)\log4)^{1/3}$, if $m,n\ge p^\gamma$ then for sufficiently large $p$
+\[
+ \frac{\gap_\chi(A,B)}{mn}\ge \exp\big(-\lambda(\log p)^{1/3}\big). \tag{11}
+\]
+For large primes $p\equiv1\pmod4$ the clique number of the Paley graph satisfies
+\[
+ \omega(G_p)<p^{1/3}\exp\big(0.595(\log p)^{1/3}\big). \tag{12}
+\]
+\end{thm}
+
+\hd{Deductions from the defect bound}
+As in Corollary~\ref{gap}, choose the most frequent nonzero phase per row before sampling both sets down to $\lceil p^\gamma\rceil$. At the reduced sizes, $X=(1-2\gamma)\log p+O(1)$ and both logarithms in the hypothesis grow linearly in $\log p$. Choose $C$ strictly between $C_*$ and $\lambda/(1-2\gamma)^{1/3}$. Taking expectations gives $\gap_\chi(A,B)/(mn)\ge \sin^2(\pi/k)\exp(-CY)$. The strict upper bound on $C$ absorbs this fixed factor for large $p$, proving (11). The threshold for $\lambda$ at $\gamma=0.49$ is $0.692929\ldots$, so $0.70$ suffices.
+
+For (12) take $m=n=\lceil p^{1/3}\exp(s(\log p)^{1/3})\rceil$ and $t=(p-1)/2$. Then
+\[
+ \log(n^3/t)=3s(\log p)^{1/3}+O(1),\qquad Y\sim 3^{-1/3}(\log p)^{1/3}.
+\]
+The hypotheses hold for some $C>C_*$ whenever $s>(4\log 4)^{1/3}/3=0.589998\ldots$. A clique of size $n$ would give $D=0$ by taking its vertex set and its negative with the square coset in every row. This proves (12) with $s=0.595$.
+
+\hd{Comparison with (2)}
+Under Theorem~\ref{asym}, $n^{d-1}\ge t^\eta$ and $(m^2n/t)^d\ge mt^\eta$. If $X\to\infty$, these imply the hypotheses above since $X\le\log t$, and $\exp(-CY)\gg\exp(-X/(d-1))$. For bounded $X$, both sizes diverge ($m^{d-1}\ge t^\eta$), so Theorem~\ref{explicit} gives $D\gg mn$. This proves (2) by passing to subsequences. A fixed positive relative gap for arbitrary $m=n=\lceil p^{0.49}\rceil$ remains open here.
+
+\hd{Method}
+The note \cite[Section 3]{H} states $\omega(G_p)\le p^{1/3}\exp((\log p)^{1/3})$ using separate degree bounds and the Brunn--Minkowski inequality. We refine the descent in Section 5 in two ways. Forced zeros reduce the cost of each coefficient according to its degree. We also bound the space of leading layers invisible on the first few coordinate slices. These estimates allow us to choose the cutoff and the enlargement anew at each step.
+
+\hd{Separate degrees}
+As in Section 4, $k$ now denotes the grid dimension. Put $s_E=p-t+E-1$ and let
+\[
+ \mathcal P_k(E,R)=\left\{\sum_{|\alpha|<R} c_{s_E}(\alpha) f_{|\alpha|}(\alpha)\bfx^\alpha
+ \ :\ f_j\in K[Z_1,\ldots,Z_k],\ \deg_{Z_i}f_j<E\text{ for all }i,j\right\}.
+\]
+Here $R$ is the total degree cutoff. Write $a_k(E,R)$ for the dimension of this space and $\mu_k(E,R)$ for the dimension of its grid kernel. We work with $E\ge2,\ R<s_E,\ s_E+R<p$. On each layer the multiples of $\sum Z_i-j$ by polynomials with individual degrees $<E-1$ vanish, giving
+\[
+ a_k(E,R)\le R(E^k-(E-1)^k)\le kRE^{k-1}.
+\]
+For $R\le n$ the kernel is zero by interpolation.
+
+Suppose $k\ge2,\ R>n$. Write $b=2E-2$. Choose positive integers $P,F,N,M,A_0$ such that
+\[
+ P+b<p,\quad (k-1)b<n,\quad b<N,\quad E\le A_0\le b,\]
+\[
+ F+2N+(k-1)b\le M<R,\qquad
+ (n-A_0)(N-A_0)>(A_0+1)(P+A_0).
+\]
+Here $P$ is the coefficient degree cap and $F$ is the filtration block length. Then
+\[
+ \begin{aligned}
+ \frac{(P+1)\mu_k(E,R)-kR a_k(E,R)}{\lceil R/F\rceil}
+ &\le 2(k-1)M a_{k-1}(E,M)+ n\sum_{j=1}^M \mu_{k-1}(E,j)
+ \\ &\quad{}+F(P+1)(b-A_0)^{k-1}.
+ \end{aligned} \tag{13}
+\]
+
+\hd{Proof of (13)} As in the proof of (9), take basis coefficients of degree at most $P$ in $T$, impose grid vanishing, and filter by total degree in blocks of length $F$. In detail, one needs only $a_k-\mu_k$ rows over $K$, each costing at most $P+1+kR$ equations once cleared. A complement at one step has dimension at least the left side of (13). Each nonzero member $V$ has degree $q$ with $q_0-F<q\le q_0<R$ for a common $q_0$. Put $z=T-T^p,\ g=\prod_{u\in B}(T+u)$ and
+\[
+ {\mathcal R}(T,\mathbf y)=\operatorname{rem}_{g^M}\big[z^{q_0}V(T,z^{-1},\mathbf y)\big].
+\]
+Every coefficient of $\mathbf y^\beta$, $h=|\beta|$, is divisible by $g^h$ for $h<M$, and vanishes for $h\ge M$. This holds because $g\mid z$ and the exponent on $z$ is at least $h$. For $h<M$ divide that coefficient by $c_{s_E}(\beta)$. Before reduction it is
+$\sum_{i=0}^{q_0-h}\binom{s_E}i z^{q_0-i} f_{i+h}(i,\beta)$, retaining individual degrees $<E$ in $\beta$ on the layer. Thus every $T$-coefficient of ${\mathcal R}$ belongs to the smaller normalized space.
+
+Force $\deg_T {\mathcal R}<nM-2(k-1)M$ at the first cost on the right of (13). Now ${\mathcal R}$ is in the smaller kernel. Indeed clear the evaluation by $\prod_{i=2}^k(T+v_i)^{2M}$. It has degree $<nM$. At $T=-u$ a repeated label supplies the multiplicity $M$ by clearing. Otherwise use $z\equiv T+u\bmod(T+u)^M$ and the original grid relation.
+
+\hd{Degree count} Order monomial coordinates by decreasing total degree and choose independent coordinate functionals greedily on the smaller kernel over $K$. The number of chosen coordinates of degree $<j$ is exactly $\mu_{k-1}(E,j)$, since killing all coordinates of degree at least $j$ leaves precisely the kernel with that cutoff. Each chosen coefficient of degree $h$ in $\mathbf y$ is a multiple of $g^h$ of $T$-degree $<nM$, so it costs at most $n(M-h)$ equations over $\mathbb F_p$. Summing gives the second term in (13). This step exploits the divisibility \emph{after} taking the remainder.
+
+\hd{Leading layers on early slices} Suppose (13) fails. After imposing ${\mathcal R}=0$ the dimension left is strictly greater than the last term of (13). We show that this gives a nonzero member whose leading layer has a nonzero restriction to some $\alpha_1=i$ with $0\le i\le A_0$.
+
+On the hyperplane $\sum\alpha_j=q$, put $y=(\alpha_2,\ldots,\alpha_k)$, $x=q-\sum y_j$. Regard a layer polynomial as $f(x,y)$ with all individual degrees below $E$, restricted by this substitution. Suppose it vanishes identically on the slices $x=i$, $0\le i\le A_0$. For $i<E$, the polynomial $f(i,y)$ is divisible by $q-\sum y_j-i$ in the polynomial ring in $y$. The quotient has each degree at most $E-2$ since the divisor is linear in every variable. Interpolate $f$ in its first variable at $0,\ldots,E-1$ before substitution. After substitution every Lagrange summand is $(x)_E$ times a constant times that quotient. Thus the restriction is $(x)_E$ times a polynomial of separate degrees at most $E-2$. The remaining slices $E,\ldots,A_0$ force that polynomial to be divisible by their distinct linear factors as well. The dimension of possible restrictions is at most
+\[
+ (E-1-(A_0+1-E))^{k-1}=(b-A_0)^{k-1}.
+\]
+All factors are distinct since $b<n<p$. The claim also covers $A_0=b$, when the space is zero.
+
+Filter the remaining family one total degree at a time. If every leading layer vanished on those slices, each successive quotient would have dimension at most $(P+1)(b-A_0)^{k-1}$ over $\mathbb F_p$, by applying this argument to each coefficient of $T$. There are at most $F$ layers, which contradicts the dimension left. A layer is read here after division by its nonzero binomial weights. Its polynomial restriction is well-defined for $q\ge n$, since the integer simplex contains a full interpolation box after one coordinate is eliminated, by $(k-1)b<n$. Grid interpolation gives $q\ge n$ for every nonzero member.
+
+Take the resulting member and slice $i\le A_0$. Substitute for the second coordinate. The individual degrees in the other free coordinates are at most $b$. Thus take $0\le\beta_\ell\le b$ with $f_q(i,q-i-|\beta|,\beta)\ne0$, now with $k-2$ entries in $\beta$. Put $q'=q-|\beta|$, $U=T+u$, and
+\[
+ G_j=\sum_{\ell=0}^{q'-j}U^\ell\binom{s_E}{q'-j-\ell}
+ f_{q-\ell}(q'-j-\ell,j,\beta).
+\]
+At every $u\in B$, $U^N\mid G_j$ for $j\le\min(q',N+b)$. This follows by taking the coefficient of index $(j,\beta)$ in $U^{q_0}V(T,U^{-1},\mathbf y)$ modulo $U^M$, with removed exponent at most $F-1+N+(k-1)b$. For $\ell<N$ the quotient
+\[
+ \binom{s_E}{q'-j-\ell}/\binom{s_E+N}{q'-j}
+ =\frac{(q'-j)_\ell(s_E+N-q'+j)_{N-\ell}}{(s_E+N)_N}
+\]
+uses falling factorials and has degree $\le N$ in $j$. Hence the normalized expression modulo $U^N$ has degree at most $N+b$, and interpolation propagates the divisibility through $j=q'$. Take $j=q'-i$. The polynomial $G_{q'-i}(T,u)$ is nonzero at $u=-T$, with degrees in $u,T$ at most $A_0,P+A_0$. As in Section 5, a basis of the $\F$-span of its coefficients in $u$ has size at most $A_0+1$ and nonzero Wronskian since its degrees can be made distinct below $p$. For at least $n-A_0$ labels the specialized polynomial is nonzero and can serve as first basis vector. The Wronskian then has at least $N-A_0$ zeros counted with multiplicity at each corresponding point, contradicting the upper bound $(A_0+1)(P+A_0)$ for its degree. This proves (13).
+
+\hd{Enlarging a kernel}
+If $\mu_j(E,R)\ge\delta RE^{j-1}$, enlarge $E$ to $E+h$ and $R$ to $R+r+(j-1)h$ for positive integers $h,r$ with $s_{E+h}+R+r+(j-1)h<p$ and enlarged cutoff below $s_E$. We claim
+\[
+ \mu_j(E+h,R+r+(j-1)h)^{1/j}
+ \ge(\delta R E^{j-1})^{1/j}+(r h^{j-1})^{1/j}. \tag{14}
+\]
+Here and below all kernel dimensions are over $K$. Take a basis with distinct lexicographic leading exponents ${\mathcal S}$. Following \cite[Section 3]{H}, apply the operator
+\[
+ -\partial_T+\sum_i(x_i^2\partial_{x_i}-s_E x_i).
+\]
+It preserves grid vanishing by the chain rule. On a layer of degree $l$ the new normalized coefficient from the preceding layer is
+\[
+ -\sum_i\alpha_i f_{l-1}(\alpha-\mathbf e_i)
+ =-l f_{l-1}(\alpha)+\sum_i\alpha_i(f_{l-1}(\alpha)-f_{l-1}(\alpha-\mathbf e_i)).
+\]
+Thus the separate bounds persist. Apply the operator zero through $r$ times. Each application shifts the leading exponent by $\mathbf e_1$, since the leading coefficient is multiplied by $\alpha_1-s_E\ne0$. Multiply by monomials of exponents $(0,i_2,\ldots,i_j)$ with $0\le i_\ell\le h$. Identity (8), now with upper index $s_E+h$, makes each normalization ratio a polynomial of degree at most $h$ in that coordinate. The required increase in cutoff is at most $r+(j-1)h$. The enlarged kernel has at least $|{\mathcal S}+I|$ independent elements for the lattice box $I=[0,r]\times[0,h]^{j-1}\cap\mathbb Z^j$. Let $B_0=[0,r]\times[0,h]^{j-1}$. Since the side lengths are integers,
+\[
+ ({\mathcal S}+[0,1]^j)+B_0=({\mathcal S}+I)+[0,1]^j .
+\]
+The unit cubes on the right have disjoint interiors. The Brunn--Minkowski inequality applied to the two sets on the left gives (14).
+
+\section{Choosing the successive cutoffs}
+\begin{proof}[Proof of the defect bound in Theorem~\ref{growing}]
+Choose constants $C_*<c<C,\ 4<K_0,\ \log K_0<\tau'<{\tau}$, and $0<\xi<c$, close enough to their respective endpoints that
+\[
+ c^3-\xi^3>12{\tau}.
+\]
+Take $0<\epsilon<1$ so small that $(4+3\epsilon)^2<4K_0$. Use
+\[
+ d=1+\left\lfloor\frac{(c^2-\xi^2)Y^2}{4{\tau}}\right\rfloor,\quad
+ z_i=(c^2Y^2-4{\tau}i)^{1/2},\quad \theta_i=e^{-z_i/2}
+ \quad (0\le i\le d-1).
+\]
+All asymptotic estimates below are uniform in the indicated steps. Define
+\[
+ e=\left\lfloor \frac{n\exp(-cY)}{2d}\right\rfloor,\quad J=\lceil d^2t/m\rceil,\quad
+ E_0=2de,\quad R_0=2J+dE_0.
+\]
+Thus $e$ grows faster than any power of $Y$ by hypothesis, $J\sim d^2n\exp(X)$, $R_0\sim 2J$, $R_0=o(t)$. Indeed $m\ge\exp(X+CY)$, and $n/t=e^{-X}/m=o(1)$.
+
+We prove grid separation as defined in Section 3 for the chosen $e,J,d$. Suppose it fails. The pole argument of Section 4 gives
+\[
+ \mu_d(E_0,R_0)\ge J(E_0-e+1)^{d-1}-E_0^d
+ \ge\theta_0 R_0E_0^{d-1}. \tag{15}
+\]
+In detail, differentiate the nonzero function $0,\ldots,J-1$ times and multiply by independent powers $0,\ldots,E_0-e$ of the last $d-1$ variables. The leading pole at $T+v_1=0$ strictly increases since $t+2J<p$. The images have individual degrees below $E_0$. After removing $\prod x_i^{t-E_0+1}$ the normalized generators lie in $\mathcal P_d(E_0,R_0)$ by (8) with $h=E_0-1$. The factor has no zero on the grid over $K$. Finally $(1-1/(2d))^{d-1}\ge1/2$ and $E_0=o(J)$.
+
+At step $i$, let $k=d-i$, $E=E_i,\ R=R_i,\ \theta=\theta_i$. Maintain
+\[
+ E_0\le E\le n\exp(-z_i),\quad R\le R_0,\quad
+ \mu_k(E,R)\ge\theta R E^{k-1}.
+\]
+Then $R>n$. We only perform steps while $k>k_*=\lceil Y^{3/2}\rceil$. Set
+\[
+ P=\lceil d^4 R/\theta\rceil,\quad w=EP/n,\quad A_0=\lfloor(1+\epsilon/2)E\rfloor,\]
+\[
+ F=\lceil2w\rceil,\quad N=\lceil(1+\epsilon)w\rceil,\quad
+ M=\lceil(4+3\epsilon)w\rceil.
+\]
+We have $P=o(t)$ since $R_0/t=O(d^2/m)$ and $1/\theta\le\exp(cY/2)$. Also $w/E\ge d^4/\theta$, $w/R\le(1+o(1))d^4\exp(-z_i/2)=o(1)$ and $kE=o(n)$. These give the hypotheses of (13), since the Wronskian lower and upper sides are $(1+\epsilon+o(1))EP$ and $(1+\epsilon/2+o(1))EP$, respectively. The cutoff condition uses $F+2N+(k-1)b\le(4+2\epsilon+o(1))w$. All needed binomial upper indices remain below $p$, because $R_0+O(n)=o(t)$ and $s_E=p-t+E-1$.
+
+The left side of (13) is at least $(2-o(1))\theta Pw E^{k-1}$. The subtracted dimension cost has relative size $O(d^{-2})$ before division by the number of blocks. The first term on the right of (13) is $O(d^2M^2E^{k-2})=o(\theta Pw E^{k-1})$, since $d^2/(n\theta)=o(1)$. The last term on the right is negligible on the same scale because
+\[
+ \theta^{-1}((b-A_0)/E)^{k-1}
+ \le \exp(cY/2)(1-\epsilon/2)^{k_*}=o(1).
+\]
+If every $1\le j\le M$ had $\mu_{k-1}(E,j)<(\theta/K_0)jE^{k-2}$, the sum over cutoffs would be bounded by
+\[
+ \frac{n\theta}{2K_0}M(M+1)E^{k-2}
+ =\left(\frac{(4+3\epsilon)^2}{2K_0}+o(1)\right)\theta Pw E^{k-1},
+\]
+a contradiction. Therefore some cutoff ${R_*}\in(n,M]$ has
+\[
+ \mu_{k-1}(E,{R_*})\ge(\theta/K_0){R_*}E^{k-2}.
+\]
+Interpolation gives ${R_*}>n$. The sum in (13) yields some such ${R_*}$, which need not equal $M$.
+
+Let $\lambda=2\tau'/z_i,\ h=\lceil\lambda E\rceil,\ r=\lceil\lambda {R_*}\rceil$. Take $E_{i+1}=E+h,\ R_{i+1}={R_*}+r+(k-2)h$. Then
+\[
+ \log(E_{i+1}/E)\le 2\tau'/z_i+1/E\le z_i-z_{i+1}
+\]
+since $z_i-z_{i+1}\ge2{\tau}/z_i$. Also $kE/{R_*}\le d\exp(-\xi Y)=o(1)$, giving
+\[
+ \log(R_{i+1}/R)\le-z_i/2+O(\log Y). \tag{16}
+\]
+In particular the new cutoff decreases and (14) applies. Put $l=k-1,\ \delta=\theta/K_0$. After division by the new scale, (14) gives
+\[
+ \frac{\mu_l(E_{i+1},R_{i+1})}{R_{i+1} E_{i+1}^{l-1}}
+ \ge (1-o(1))\left(\frac{\delta^{1/l}+\lambda}{1+\lambda}\right)^l
+ \ge (1-o(1))\delta^{1/(1+\lambda)}.
+\]
+Here the rounding and extra cutoff terms give relative error $O(d/E+1/{R_*}+dE/{R_*})=o(1)$. The last step is weighted AM--GM. The logarithm of the ratio of this lower bound to $\theta_{i+1}$ is
+\[
+ z_{i+1}/2-\frac{z_i/2+\log K_0}{1+2\tau'/z_i}+o(1)
+ = \tau'-\log K_0+o(1)>0 .
+\]
+This maintains the induction.
+
+Finally
+\[
+ \frac12\sum_{i=0}^{d-2}z_i
+ =\frac{c^3-\xi^3}{12{\tau}}Y^3+O(Y)
+\]
+by integration of the square root. As $\log(R_0/n)=X+O(\log Y)$ and $d\log Y=o(X)$, we may omit the final $k_*-1$ terms of the sum at cost $O(Y^{5/2})=o(X)$. Summing (16) therefore yields $R_{d-k_*}<n$. This contradicts the positive kernel at dimension $k_*$ by grid interpolation. Separation follows.
+
+Finally apply (5) of Lemma~\ref{slice}. We have $dt/J\le m/d$, $d=o(m)$ and
+\[
+ \frac{d^2J}{m e}\ll d^5 \exp(cY)\frac{t}{m^2n}
+ \le d^5\exp(-(C-c)Y)=o(1).
+\]
+Thus $D\ge me/(2d)\ge mn\exp(-C Y)$ eventually, as required.
+\end{proof}
+
+\section{Limits of the dimension count}
+For squares, one can try to allow a different polynomial on each sign or keep only subrectangles with a strong bias. We describe the limitation of these variants when one uses just the dimension comparison of Lemma~\ref{slice}. Work with abstract sign arrays without zeros.
+
+\hd{The test}
+Put $t=(p-1)/2$. Let the rectangle have $m$ rows and $n$ columns, with $r_a$ minus signs in row $a$. Allow any number $d\ge1$ of variables, $1\le e_i\le n$, $1\le J\le p-t$, and put
+\[
+ E=\prod_i e_i,\quad e_*=\min_i e_i,\quad
+ L=E+(J-1)\left(E-\prod_i(e_i-1)\right).
+\]
+Use the original generators $W_j=[Z^j]\prod_i(U_i-Z)^{-t}$, $U_i=T+v_i$, with multipliers of degrees $<e_i$ in each variable over $K=\mathbb F_p(T)$. Their span has dimension exactly $L$. The reduction by the logarithmic derivative in Lemma~\ref{slice} applies in the rectangular box. For independence use powers of the $U_i$ as multipliers. At the largest positive order $j$ in a relation, the pole of order $t+j$ along $U_i=0$ has coefficient
+\[
+ \binom{t+j-1}{j}\prod_{h\ne i}U_h^{-t}
+\]
+times the multiplier restricted to $U_i=0$. The binomial coefficient is nonzero, so the multiplier is divisible by every $U_i$. Every retained monomial at that order is missing at least one variable, an impossibility. At order zero independence is immediate.
+
+Counting the monomials missing a coordinate of smallest degree bound gives the left inequality for every box. Separation requires the right one by injectivity of evaluation.
+\[
+ J E/e_*\le L\le n^d. \tag{A}
+\]
+
+
+In the version with two polynomials, at row $a$ let ${\Sigma}$ be the diagonal matrix of signs, and require the evaluation vectors of the two polynomials to be related by ${\Sigma}^{\otimes d}$. For the one-variable evaluation space $U$ of degrees below $e$, the intersection $U\cap {\Sigma}U$ is the direct sum of the spaces in $U$ supported on each sign class. Indeed apply $(1\pm {\Sigma})/2$. By interpolation its dimension is
+\[
+ h(e,r)=(e-r)_++(e-(n-r))_+.
+\]
+Intersections of the two tensor product spaces are tensor products of the individual intersections. To see this, in each coordinate choose a basis of the intersection and extend it separately to each of the two spaces. The union of these bases, counting common vectors once, extends to an ambient basis. Take products of the resulting bases. Evaluation is injective, so one polynomial determines the other. The same calculation applies separately to each coefficient modulo $(T-a)^J$, since the signs and evaluation points are constant. The allowed dimension per row is exactly $J\prod_i h(e_i,r_a)$. For the original slices replace $h(e,r)$ by the smaller $(e-r)_+$.
+
+Consequently, to force a contradiction by counting free coefficients against the two degree costs of Lemma~\ref{slice}, even the enlarged test needs
+\[
+ J\sum_a\prod_i h(e_i,r_a)> d(t+J)E+dJL. \tag{B}
+\]
+Here the first degree condition is on the polynomial agreeing with the rational function, the second on the reduced coefficients of that function. This is a limitation of this particular sufficient dimension comparison. Dependencies between the equations could yield stronger comparisons.
+
+\begin{thm}\label{limit}
+Fix $0<\gamma<1/2$ and $0<\eta<1/2$. Put ${n_0}=\lceil p^\gamma\rceil$. For all large primes there exist ${n_0}\times {n_0}$ sign arrays of mean $1/2-\eta+o(1)$ for which no choice of parameters can satisfy both (A) and (B), even after taking an arbitrary subrectangle, transposing, and switching row and column signs.
+\end{thm}
+\begin{proof}
+Call a row extreme if $r_a<n/4$ or $r_a>3n/4$. In a nonextreme row
+\[
+ n h(e,r_a)\le e^2.
+\]
+With one positive term this follows from $(e-n/2)^2\ge0$, and with two from $(e-n)^2\ge0$. On any row $h(e,r_a)\le e$. Thus if $q$ rows are extreme, (A) and (B) require
+\[
+ q + m e_*/J\ \ge\ q+mE/n^d\ \ge\ \sum_a\prod_i\frac{h(e_i,r_a)}{e_i}
+ >\frac{dt}{J}+\frac{dJ}{e_*}.
+\]
+Since $me_*\le {n_0}^2=o(t)$, one would need
+\[
+ q>\frac{dt-me_*}{J}+\frac{dJ}{e_*}
+ \ge 2\sqrt{\frac{d(dt-me_*)}{e_*}}
+ \ge d\sqrt{2t/e_*}. \tag{C}
+\]
+Thus the comparison cannot exclude an array in which every row has between one quarter and three quarters positive signs.
+
+Choose independent signs with minus probability $1/4+\eta/2$. Their mean over the array is $1/2-\eta+o(1)$ with probability tending to one. For any fixed $n$ columns and switches of their signs, every entry in a row has minus probability between $1/4+\eta/2$ and $3/4-\eta/2$. Hoeffding's inequality bounds the probability of an extreme row by $2\exp(-cn)$, where $c=\eta^2/2$. Row switches preserve extremeness.
+
+Take ${h_0}=\lceil 4\log(2{n_0})/c\rceil$. The probability that some choice of at least ${h_0}$ columns, their sign switches and ${h_0}$ distinct extreme rows exists in either orientation is at most
+\[
+ 2\sum_{n={h_0}}^{n_0} {n_0}^{h_0}(2{n_0})^n 2^{h_0}\exp(-c{h_0}n)=o(1),
+\]
+since $({h_0}+n)\log(2{n_0})\le c{h_0}n/2$. Thus for $n\ge {h_0}$ we have $q<{h_0}$ simultaneously, contradicting (C) since $e_*\le {n_0}$. For $n<{h_0}$, (C) would require $q>\sqrt{2t/{h_0}}>{n_0}$ eventually.
+\end{proof}
+The absolute mean is at most the average of the absolute row means. Thus (A) and (B) alone cannot force a relative deficit of $1/2+\delta$ for any fixed $\delta>0$. Theorem~\ref{limit} leaves open a smaller positive constant at $p^{0.49}$. The arrays need not occur in a character table.
+
+\section{Condition numbers of Paley frame submatrices}
+Let $p\equiv1\pmod4$ be prime and let $\chi$ be quadratic. On $\F\cup\{\infty\}$ define the symmetric matrix $S$ by $S_{ij}=\chi(i-j)$ for finite indices, $S_{i\infty}=S_{\infty i}=1$ for finite $i$, and $S_{\infty\infty}=0$. The character correlation in Section 2 gives $S^2=pI$. Since $\operatorname{tr}S=0$, the matrix $G=I+S/\sqrt p$ has eigenvalues $0$ and $2$ with equal multiplicities. It is the Gram matrix of a Paley equiangular tight frame $\Phi$ in dimension $(p+1)/2$.
+
+The entrywise bound alone gives $\|G[\Omega,\Omega]-I\|_{\rm op}\le (|\Omega|-1)/\sqrt p$. We improve the support size by a constant factor by estimating the absolute column sums of the \emph{square} of the restricted matrix $S[\Omega,\Omega]$. Bandeira, Mixon and Moreira \cite{BMM} obtain a power improvement under a discrepancy conjecture. Bandeira \cite[Conjecture 29]{R} asks for a uniform bound at $p^{1/2+\eps}$ columns for some fixed $\eps>0$. That range remains open here.
+
+\begin{cor}\label{frame}
+Put $\gamma=1+1/20000$. For every such prime $p\ge10^{14}$, every nonempty set $\Omega$ of at most $\lfloor\gamma\sqrt p\rfloor$ columns satisfies
+\[
+ \|\Phi_{\Omega}^*\Phi_{\Omega}-I\|_{\rm op}<\frac{39999}{40001},
+ \qquad \frac{\sigma_{\max}(\Phi_{\Omega})}{\sigma_{\min}(\Phi_{\Omega})}<200. \tag{17}
+\]
+Here $\Phi_{\Omega}$ consists of the indicated columns. In particular the first inequality gives a uniform restricted isometry constant strictly below one.
+\end{cor}
+\begin{proof}
+Put $x=\sqrt p\ge10^7$. By interlacing we may take $|\Omega|=n=\lfloor\gamma x\rfloor$. Write $A=\Omega\cap\F$, $m=|A|$ and $S_{\Omega}=S[\Omega,\Omega]$. Then $x+8\le m\le\gamma x$. Take
+\[
+ t=(p-1)/2,\qquad J=\lceil4t/m\rceil,\qquad
+ m\le J\le 2x+1\le 2.001x\le t/100,
+\]
+where $m\le J$ follows from $m^2\le \gamma^2 p<2(p-1)$. For $U\subseteq A$ of size $b$ put $e=\lfloor b^2/(600J)\rfloor$. We claim
+\[
+ mb-\sum_{i\in A}\left|\sum_{j\in U}\chi(i-j)\right|
+ \ge \frac{(m-8)b^2}{1200J}-\frac m2-4J. \tag{18}
+\]
+For $e\ge1$ apply (1) on $A,-U$ with majority signs as in Corollary~\ref{gap}. The deficit is at least
+\[
+ 2D\ge e(m-2t/J-4)-4J\ge
+ \left(\frac{b^2}{600J}-1\right)\frac{m-8}{2}-4J,
+\]
+which implies (18). For $e=0$ the right side of (18) is negative.
+
+Fix $k\in \Omega$. Split the finite indices $j$ with $(S_{\Omega})_{jk}\ne0$ into sets $U_+,U_-$ of sizes $b_+,b_-$ according to the sign of $(S_{\Omega})_{jk}$. For finite $i$, $(S_{\Omega}^2)_{ik}$ is the difference of the two character sums in (18), plus a possible term from $j=\infty$. Bound all products involving $i=\infty$ or $j=\infty$ by one. Subtracting the two deficits from the trivial bound $n^2$ gives
+\[
+ \sum_{i\in \Omega}|(S_{\Omega}^2)_{ik}|
+ \le n^2-\frac{(m-8)(b_+^2+b_-^2)}{1200J}+m+8J
+ \le n^2-\frac{x^2}{2400\cdot2.001}+18x ,
+\]
+since $b_+^2+b_-^2\ge(m-1)^2/2\ge x^2/2$. By symmetry the largest absolute column sum bounds $\|S_{\Omega}^2\|_{\rm op}=\|S_{\Omega}\|_{\rm op}^2$. Therefore
+\[
+ \|G[\Omega,\Omega]-I\|_{\rm op}^2\le\gamma^2-\frac1{2400\cdot2.001}+\frac{18}{10^7}
+ <(0.999948)^2<\left(\frac{39999}{40001}\right)^2.
+\]
+The eigenvalue ratio of $G[\Omega,\Omega]$ is therefore less than $40000$, giving (17).
+\end{proof}
+
+\hd{Fourier normalizations}
+In the Paley matrix of \cite[Section 2]{BMM}, take the Fourier rows indexed by zero and the nonzero squares, with entry moduli $1/\sqrt p$ and $\sqrt{2/p}$ respectively, and append the first coordinate vector. For distinct finite columns the inner product is the quadratic Gauss sum
+\[
+ p^{-1}\sum_{x\in\F}\exp(2\pi\mathrm i x^2(i-j)/p)=\chi(i-j)/\sqrt p .
+\]
+The appended column has inner product $1/\sqrt p$ with each finite column. Thus the Gram matrix is exactly $G$.
+
+If instead the same Fourier rows have equal weights and the $p$ finite columns are normalized to unit length, their off-diagonal inner products are $(1+\sqrt p\,\chi(i-j))/(p+1)$. The entrywise difference from the finite part of $G$ is at most $2/p$, so the operator norm difference is at most $2n/p\le 2\gamma/\sqrt p<10^{-6}$. Since $0.999949<39999/40001$, (17) holds for this variant as well.
+
+\section*{Provenance and AI disclosure}
+Sections 4 and 5 follow Cochrane \cite{C} and the note contributed by Gheorghe Hagi \cite{H}. The separate degrees and kernel enlargement in Section 7 follow \cite[Section 3]{H}. AI assistants were used extensively to develop and check the arguments, prepare the computational tests and draft the exposition. The proofs have not been formalized. 
+\section*{Data and code availability}
+The directory \texttt{checks/} contains four Python scripts with expected outputs. Run \texttt{make check} for finite tests of the polynomial identities, dimension counts and frame estimates.
+
+\begin{thebibliography}{9}\small
+\bibitem{BMM} A. S. Bandeira, D. G. Mixon and J. Moreira, \emph{A conditional construction of restricted isometries}, Int. Math. Res. Not. IMRN 2017 (2017), 372--381. \href{https://doi.org/10.1093/imrn/rnv385}{doi:10.1093/imrn/rnv385}.
+\bibitem{C} A. Cochrane, \emph{Breaking the square-root barrier for Paley cliques and bilinear character sums}, preprint, 2026. \href{https://arxiv.org/abs/2612.36673v1}{arXiv:2612.36673v1}.
+\bibitem{H} G. Hagi (contributor), \emph{A $p^{1/3+o(1)}$ bound for cliques in prime Paley graphs}, preprint, 2026. \href{https://hexagonmath.org/2612.06635v1}{Hexagon 2612.06635v1}.
+\bibitem{R} A. S. Bandeira, \emph{On the clique number of the Paley graph (problems 25--29)}, Randomstrasse 101, ETH Z\"urich, 2025. \href{https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/}{Conjecture 29}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these verification scripts."
+title: "Verification scripts for Quantitative gaps in bilinear character sums over prime fields"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Taylor
+    given-names: Bradley Arthur
+    orcid: "https://orcid.org/0009-0006-5164-4676"
+preferred-citation:
+  type: unpublished
+  title: "Quantitative gaps in bilinear character sums over prime fields"
+  authors:
+    - family-names: Taylor
+      given-names: Bradley Arthur
+      orcid: "https://orcid.org/0009-0006-5164-4676"
+  year: 2026
+  notes: "Preprint, revision 4, 26 December 2026."
