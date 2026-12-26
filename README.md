@@ -3,6 +3,7 @@
 [Bradley Arthur Taylor](https://orcid.org/0009-0006-5164-4676) · 26 December 2026
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25652875.svg)](https://doi.org/10.5281/zenodo.25652875)
+[![Lean verification](https://github.com/batchatco/paley-defects/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/batchatco/paley-defects/actions/workflows/lean.yml)
 
 [Read the preprint](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Verification scripts](checks/)
 
@@ -28,6 +29,10 @@ The absolute values allow the preferred sign to vary by row. The proof counts ex
 The paper includes the grid proofs and builds on [Cochrane](https://arxiv.org/abs/2612.36673v1) and [the note contributed by Hagi](https://hexagonmath.org/2612.06635v1).
 
 ## Formal verification
+
+[Lean verification](https://github.com/batchatco/paley-defects/actions/workflows/lean.yml) runs on GitHub-hosted Linux runners for pushes, pull requests and manual runs. It uses the pinned Lean toolchain and Mathlib dependencies, builds every local proof module from source, replays each with `leanchecker` and runs both axiom audits. It also compares the complete standard output of `lean/verify.sh` with [the saved transcript](lean/replay.txt).
+
+The badge tracks `main`. The workflow was added after v1.1.0. The [tagged Lean directory](https://github.com/batchatco/paley-defects/tree/v1.1.0/lean) has Git tree ID `ccc469864108e43b79fead9e21ff5c31a0d73956`. Each job reports the tree it checked so readers can compare it with that release.
 
 The [proof map](lean/README.md) links the statements to Lean declarations and gives the commands for a fresh build, kernel replay and axiom audit. Lemma 5 uses coefficient arrays after clearing denominators. Theorem 7 formalizes the numerical obstruction to satisfying (A) and (B) simultaneously. The discussion motivating that test is outside the formal statement.
 

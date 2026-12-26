@@ -1,0 +1,68 @@
+name: Lean verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: Build, replay and audit Lean proofs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: lean
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify source manifest
+        run: |
+          git rev-parse HEAD:lean
+          sha256sum --quiet -c SHA256SUMS
+
+      - name: Install elan and the pinned Lean toolchain
+        run: |
+          cd "$RUNNER_TEMP"
+          curl --fail --location --retry 4 --output elan.tar.gz \
+            https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum -c -
+          tar -xzf elan.tar.gz elan-init
+          ./elan-init -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat "$GITHUB_WORKSPACE/lean/lean-toolchain")"
+
+      - name: Fetch the pinned dependencies and imported Mathlib modules
+        run: |
+          lean --version
+          mapfile -t imports < <(awk '$1 == "import" && $2 ~ /^Mathlib[.]/ {print $2}' *.lean | sort -u)
+          lake exe cache get "${imports[@]}"
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+
+      - name: Compile from source, replay each module and audit all declarations
+        env:
+          CHECK_JOBS: "2"
+        run: |
+          set -euo pipefail
+          bash verify.sh 2> >(tee "$RUNNER_TEMP/audit.txt" >&2) | tee "$RUNNER_TEMP/replay.txt"
+
+      - name: Compare the transcript and report the audit
+        run: |
+          actual="$RUNNER_TEMP/replay.txt"
+          diff -u replay.txt "$actual"
+          summary=$(grep -Ex 'Verified [0-9]+ declarations including [0-9]+ theorem constants over [0-9]+ local modules' "$RUNNER_TEMP/audit.txt")
+          {
+            echo '### Lean verification passed'
+            echo
+            echo "- Proof tree $(git rev-parse HEAD:lean)"
+            echo "- $(grep -c '^compiled ' "$actual") modules compiled and $(grep -c '^replaying ' "$actual") replayed"
+            echo "- $(grep -c "^'" "$actual") named axiom checks"
+            echo "- $summary"
+            echo '- Replay transcript matches lean/replay.txt byte for byte.'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
